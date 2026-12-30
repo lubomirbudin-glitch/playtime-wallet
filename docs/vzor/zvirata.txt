@@ -1,0 +1,33 @@
+# název: Zvířata
+# id: zvirata
+# verze: 1
+# autor: Časová peněženka
+# věk: 8-10
+# licence: CC BY-SA 4.0
+# popis: Čím se od sebe liší savci, ptáci, hmyz a další skupiny a jak zvířata žijí.
+# závěrečný úkol: Vyber si zvíře a vysvětli, co jí, kde žije a co mu pomáhá přežít. Můžeš ho i nakreslit.
+
+Kolik nohou má pavouk?;8
+Kolik nohou má včela?;6
+Které zvíře je savec?;netopýr;tučňák;žralok
+Které zvíře je pták?;tučňák;netopýr;motýl
+Čím dýchá kapr?;žábrami;plícemi;kůží
+Čím dýchá delfín?;plícemi;žábrami;kůží
+Jak se jmenuje mládě krávy?;tele
+Jak se jmenuje mládě koně?;hříbě
+Co se vylíhne z motýlího vajíčka?;housenka;motýl;kukla
+Co se vylíhne ze žabího vajíčka?;pulec;malá žába;rybka
+Které zvíře v zimě spí zimním spánkem?;ježek;liška;zajíc
+Který pták odlétá na zimu do Afriky?;vlaštovka;vrabec;sýkora
+Čím se živí býložravec?;rostlinami;masem;jen hmyzem
+Které zvíře je masožravec?;rys;zajíc;srnec
+Které zvíře má vnitřní kostru?;had;hlemýžď;brouk
+Který savec umí opravdu létat?;netopýr;veverka;lasička
+Co staví bobr na potoce?;hráz;hnízdo na stromě;pavučinu
+Z čeho včely dělají med?;z nektaru;z vosku;z vody
+K čemu jsou zajíci dlouhé uši?;aby dobře slyšel;aby rychleji běžel;aby lépe viděl
+Které zvíře snáší vejce?;slepice;kočka;ovce
+Čím je pokryté tělo ptáků?;peřím;šupinami;srstí
+Které zvíře je noční lovec?;sova;slepice;kráva
+Proč mají ježci bodliny?;na obranu;na lovení ryb;na létání
+Největší zvíře na světě je;plejtvák obrovský;slon africký;žirafa

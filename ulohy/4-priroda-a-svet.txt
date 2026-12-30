@@ -1,0 +1,114 @@
+# název: Příroda a svět
+# id: priroda-a-svet
+# verze: 1
+# autor: Časová peněženka
+# věk: 8-10
+# licence: CC BY-SA 4.0
+# popis: Zvířata, rostliny, lidské tělo, vesmír a zeměpis.
+# závěrečný úkol: Vyber si zvíře, rostlinu nebo zemi a vysvětli o nich pět zajímavých věcí. Můžeš je i nakreslit.
+Která planeta je nejblíž Slunci?;Merkur;Mars;Venuše
+Která planeta je největší ve sluneční soustavě?;Jupiter;Země;Saturn
+Co obíhá kolem Země?;Měsíc;Slunce;Mars
+Které zvíře je savec?;velryba;žralok;kapr
+Které zvíře klade vejce?;želva;kočka;netopýr
+Kolik nohou má pavouk?;8
+Kolik nohou má hmyz?;6
+Který strom má jehličí?;smrk;dub;lípa
+Který strom na zimu shodí jehličí?;modřín;smrk;borovice
+Hlavní město Slovenska je;Bratislava;Košice;Vídeň
+Hlavní město Francie je;Paříž;Londýn;Řím
+Která řeka teče Prahou?;Vltava;Morava;Odra
+Která řeka teče Brnem?;Svratka;Labe;Vltava
+Nejvyšší hora Česka je;Sněžka;Praděd;Lysá hora
+Který stát sousedí s Českem?;Polsko;Itálie;Maďarsko
+Při kolika stupních Celsia mrzne voda?;0
+Při kolika stupních Celsia se u moře vaří voda?;100
+Který orgán pumpuje krev?;srdce;plíce;žaludek
+Čím dýchají ryby?;žábrami;plícemi;ploutvemi
+Co rostliny potřebují k růstu?;světlo;tmu;hluk
+Na které straně vychází Slunce?;na východě;na západě;na severu
+Kolik je na Zemi oceánů?;5;3;9
+Kde žijí ve volné přírodě tučňáci?;na jižní polokouli;na severním pólu;v Česku
+Co přitáhne magnet?;železný hřebík;dřevěná tužka;sklenice
+Která planeta je třetí od Slunce?;Země;Mars;Venuše
+Kolik planet má sluneční soustava?;8
+Která planeta má nejnápadnější prstence?;Saturn;Mars;Merkur
+Které planetě se říká rudá?;Mars;Neptun;Jupiter
+Co je Slunce?;hvězda;planeta;měsíc
+Jak dlouho se Země otáčí kolem své osy?;jeden den;jeden měsíc;jeden rok
+Jak dlouho Země oběhne Slunce?;jeden rok;jeden den;jeden týden
+Proč Měsíc svítí?;odráží světlo Slunce;hoří;má vlastní světlo
+Kdo první vstoupil na Měsíc?;Neil Armstrong;Jurij Gagarin;Albert Einstein
+Kdo první letěl do vesmíru?;Jurij Gagarin;Neil Armstrong;Kryštof Kolumbus
+Který savec umí létat?;netopýr;veverka;klokan
+Které zvíře je obojživelník?;žába;ještěrka;kapr
+Které zvíře je plaz?;had;žába;úhoř
+Které zvíře je pták?;tučňák;netopýr;motýl
+Které zvíře je hmyz?;včela;pavouk;žížala
+Které zvíře je největší na světě?;plejtvák obrovský;slon africký;žralok bílý
+Které suchozemské zvíře je nejrychlejší?;gepard;lev;kůň
+Které zvíře je nejvyšší?;žirafa;slon;medvěd
+Které zvíře spí celou zimu?;ježek;liška;srnec
+Které zvíře staví na potoce hráze?;bobr;vydra;kapr
+Co se vylíhne z vajíčka žáby?;pulec;housenka;ptáče
+Z čeho se stane motýl?;z housenky;z pulce;z červa
+Který pták nestaví vlastní hnízdo?;kukačka;čáp;vlaštovka
+Kam na zimu odlétají vlaštovky?;do Afriky;do Grónska;nikam
+Čím se živí býložravec?;rostlinami;masem;kameny
+Které zvíře je masožravec?;vlk;zajíc;ovce
+Jak se jmenuje mládě krávy?;tele;hříbě;jehně
+Jak se jmenuje mládě koně?;hříbě;tele;kůzle
+Jak se jmenuje mládě ovce?;jehně;kůzle;štěně
+Kde včely vyrábějí med?;v úlu;v mraveništi;v noře
+Ze kterého stromu padají žaludy?;z dubu;z buku;ze smrku
+Ze kterého stromu padají kaštany?;z jírovce;z břízy;z borovice
+Který strom má bílou kůru?;bříza;dub;smrk
+Která houba je jedovatá?;muchomůrka zelená;hřib smrkový;liška obecná
+Kterou částí rostlina pije vodu ze země?;kořenem;květem;listem
+Který plyn potřebujeme k dýchání?;kyslík;dusík;hélium
+Co vznikne z vody, když zmrzne?;led;pára;mlha
+Co vznikne z vody, když se vaří?;pára;led;sníh
+Co uvidíš, když svítí slunce a prší?;duhu;polární záři;zatmění
+Čím měříme teplotu?;teploměrem;kompasem;váhou
+Kam ukazuje střelka kompasu?;na sever;na západ;ke Slunci
+Na které straně zapadá Slunce?;na západě;na východě;na jihu
+Kolik má rok ročních období?;4
+Kolik dní má přestupný rok?;366
+Který měsíc má nejméně dní?;únor;duben;listopad
+Jaký je u nás den kolem 21. prosince?;nejkratší;nejdelší;nejteplejší
+Kterým orgánem dýcháš?;plícemi;žaludkem;srdcem
+Kam se dostane jídlo, když ho polkneš?;do žaludku;do plic;do srdce
+Co chrání mozek?;lebka;žebra;páteř
+Co chrání srdce a plíce?;žebra;lebka;kolena
+Kolik smyslů se nejčastěji uvádí?;5
+Kterým smyslem poznáš vůni?;čichem;hmatem;sluchem
+Kolik prstů máš na obou rukou?;10
+Na které číslo voláš záchranku?;155
+Na které číslo voláš hasiče?;150
+Na které číslo voláš policii?;158
+Které číslo tísňového volání platí v celé EU?;112
+Hlavní město Česka je;Praha;Brno;Ostrava
+Hlavní město Německa je;Berlín;Mnichov;Vídeň
+Hlavní město Rakouska je;Vídeň;Salzburg;Berlín
+Hlavní město Polska je;Varšava;Krakov;Praha
+Hlavní město Itálie je;Řím;Benátky;Madrid
+Kolik států sousedí s Českem?;4
+Které barvy má česká vlajka?;bílou, červenou, modrou;bílou a červenou;modrou a žlutou
+Která řeka je nejdelší v Česku?;Vltava;Labe;Morava
+Které pohoří je na severu Čech?;Krkonoše;Šumava;Pálava
+Které pohoří je na jihozápadě Čech?;Šumava;Krkonoše;Beskydy
+Jak se jmenuje propast v Moravském krasu?;Macocha;Punkva;Sněžka
+Který světadíl je největší?;Asie;Evropa;Afrika
+Na kterém světadílu leží Česko?;v Evropě;v Asii;v Africe
+Který oceán je největší?;Tichý;Atlantský;Indický
+Kde žijí ve volné přírodě klokani?;v Austrálii;v Africe;v Evropě
+Kde žijí lední medvědi?;v Arktidě;v Antarktidě;v Austrálii
+Která hora je nejvyšší nad mořem?;Mount Everest;Sněžka;Mont Blanc
+Ve které zemi stojí pyramidy v Gíze?;v Egyptě;v Řecku;v Číně
+Co patří do žlutého kontejneru?;plast;papír;sklo
+Co patří do modrého kontejneru?;papír;plast;baterie
+Co patří do zeleného kontejneru?;barevné sklo;papír;plast
+Kam patří slabá baterie?;do sběrného boxu;do směsného odpadu;do papíru
+Z čeho se vyrábí papír?;ze dřeva;z písku;z ropy
+Z čeho se vyrábí mouka?;z obilí;z brambor;z mléka
+Co z toho získává elektřinu z větru?;větrná elektrárna;solární panel;přehrada

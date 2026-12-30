@@ -1,0 +1,57 @@
+ČASOVÁ PENĚŽENKA, druhá verze
+
+INSTALACE
+1. Rozbal celý zip do složky.
+2. Dítě musí mít vlastní účet Windows bez práv správce.
+3. V účtu rodiče spusť INSTALOVAT.bat, vyber účet dítěte a zadej PIN.
+
+OVLÁDÁNÍ
+Klik na ukazatel vpravo dole: výběr směru a lekce.
+Pravé tlačítko > Rodič: bonus, pauza, přehled dne (na PIN).
+
+ÚPRAVY (z účtu rodiče, Poznámkový blok spuštěný jako správce)
+C:\Program Files\Penezenka\nastaveni.ini   kurzy, stropy, večerka (platí hned po uložení)
+C:\Program Files\Penezenka\ulohy           každý soubor .txt je jeden směr
+Změny úloh platí po odhlášení a přihlášení dítěte.
+
+NEZNÁMÉ HRY A WEBY
+Co peněženka nezná, stojí minuty jako hra. V okně Rodič vyber řádek v přehledu
+a dej Zdarma nebo Zábava, platí to hned. Windows, Office, vyhledávače a běžné školní
+weby jsou zdarma od začátku.
+Kdo chce mít neznámé věci zdarma, nastaví neznamy_program a neznamy_web na 0.
+
+VIDEO VEDLE JINÉHO OKNA
+Platí se to nejdražší, co je na obrazovce vidět, i když dítě píše v jiném okně.
+Okno, které je celé zakryté nebo schované na liště, se nepočítá.
+
+VÝUKOVÉ PROGRAMY
+GCompris   gcompris.net              0,5 minuty za minutu
+Scratch 3  scratch.mit.edu/download  1 minuta za minutu
+Instaluj je z účtu rodiče pro všechny uživatele, ať jsou v Program Files. Jinde nevydělávají.
+Vydělávají i weby matika.in, lichess.org/learn a lichess.org/training.
+
+PRŮVODCE
+Po přihlášení uvítá a pak sedí v rohu nad minutami. Klik na něj otevře nabídku, další klik ho umlčí.
+Vysvětluje, ale nerozhoduje za dítě. Nic neposílá z počítače. V nastaveni.ini jde vypnout, změnit hlas
+a zadat rok a měsíc narození (dite_narozeno), podle kterého roste.
+Když ve Windows chybí český hlas, průvodce jen píše. Přidá se v Nastavení > Čas a jazyk > Řeč.
+
+JAK JE TO CHRÁNĚNÉ
+Minuty drží hlídač, který běží pod systémovým účtem. Dítě je nemůže přepsat
+a program nemůže ukončit ze Správce úloh. Když hlídač neběží, hry a videa čekají.
+
+TESTY (pro úpravy programu)
+testy\testy.ps1 ověří pravidla, testy\zkouska.ps1 skutečné procesy. Nic neinstalují.
+
+NOVÝ SMĚR
+Vytvoř ve složce ulohy soubor, třeba 90-zvirata.txt, aspoň s 10 řádky:
+# název: Zvířata
+Kolik nohou má pavouk?;8
+Které zvíře štěká?;pes;kočka;kráva
+První odpověď je správná. Bez dalších možností ji dítě píše samo.
+Soubor ukládej v kódování UTF-8.
+Celá podoba výuky, kterou jde poslat ostatním, je v docs\VYUKA.md.
+
+ZÁZNAM VÝUKY
+Peněženka si u každé lekce zapíše den, délku a které otázky byly správně, do souboru zaznam.txt.
+Co dítě napsalo, neukládá a nikam nic neposílá. V okně Rodič jde ze záznamu připravit text ke zveřejnění.

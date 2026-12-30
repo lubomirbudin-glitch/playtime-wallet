@@ -1,0 +1,109 @@
+# název: Dějiny
+# id: dejiny
+# verze: 1
+# autor: Časová peněženka
+# věk: 8-10
+# licence: CC BY-SA 4.0
+# popis: Od pravěku po dnešek, hlavně co se dělo v českých zemích.
+# závěrečný úkol: Vyber si jednu dobu a popiš den dítěte, které v ní žilo. Co jedlo, co dělalo a co nemělo?
+Co bylo dřív?;pravěk;středověk;starověk
+Co bylo naposledy?;novověk;středověk;starověk
+Kolik let má jedno století?;100
+Kolik let má jedno tisíciletí?;1000|1 000
+Do kterého století patří rok 1950?;do 20.;do 19.;do 21.
+Ve kterém století žijeme?;ve 21.;ve 20.;v 19.
+Co zkoumá archeolog?;věci ze země po předcích;hvězdy;počasí
+Které zvíře lovili pravěcí lidé?;mamuta;dinosaura;draka
+Potkali lidé živého tyranosaura?;ne, vyhynul dřív;ano, lovili ho;ano, v Praze
+Z čeho byly první nástroje lidí?;z kamene;ze železa;z plastu
+Co pravěkým lidem pomohlo proti zimě?;oheň;radiátor;elektřina
+Kde nechali pravěcí lidé malby?;v jeskyních;v knihách;na plátně v kině
+Co našli v Dolních Věstonicích?;Věstonickou venuši;zlatou korunu;rytířský meč
+Která doba byla nejdřív?;doba kamenná;doba bronzová;doba železná
+Z čeho je bronz?;z mědi a cínu;ze zlata a stříbra;ze železa
+Kdo žil na našem území před Slovany?;Keltové;Vikingové;Egypťané
+Jak se říkalo egyptskému králi?;faraon;císař;kníže
+K čemu sloužily egyptské pyramidy?;byly to hrobky;byly to školy;byly to sýpky
+Jak se jmenuje egyptské písmo?;hieroglyfy;azbuka;latinka
+Jak se jmenoval mladý faraon se zlatou maskou?;Tutanchamon;Caesar;Sokrates
+U které řeky vznikl starý Egypt?;u Nilu;u Dunaje;u Temže
+Kde vznikly olympijské hry?;v Řecku;v Římě;v Egyptě
+Kdo byl v řeckých bájích hlavní bůh?;Zeus;Mars;Perun
+Který řecký hrdina vykonal dvanáct úkolů?;Héraklés;Odysseus;Ikaros
+Kdo bojoval v římské aréně?;gladiátoři;rytíři;husité
+Kde stojí Koloseum?;v Římě;v Paříži;v Aténách
+Který Říman byl slavný vojevůdce?;Julius Caesar;Karel IV.;Napoleon
+Které město zasypala sopka Vesuv?;Pompeje;Atény;Praha
+Jaké číslo je římsky V?;5
+Jaké číslo je římsky X?;10
+Jaké číslo je římsky IV?;4
+Jaké číslo je římsky IX?;9
+Jaké číslo je římsky XII?;12
+Jaké číslo je římsky C?;100
+Kterou stavbou se Číňané bránili nájezdům?;Velkou zdí;Koloseem;pyramidou
+Kdo přivedl Čechy na horu Říp podle pověsti?;praotec Čech;kníže Václav;král Jiří
+Na kterou horu vystoupil praotec Čech?;na Říp;na Sněžku;na Blaník
+Která kněžna předpověděla slávu Prahy?;Libuše;Ludmila;Drahomíra
+Koho si vzala Libuše za muže?;Přemysla Oráče;praotce Čecha;krále Karla
+Kdo spí podle pověsti v Blaníku?;rytíři;mamuti;husité
+Jak se jmenoval Horymírův kůň?;Šemík;Bucefalos;Blesk
+Kteří bratři přinesli Slovanům písmo?;Cyril a Metoděj;Čech a Lech;Petr a Pavel
+Odkud Cyril a Metoděj přišli?;z Byzance;z Anglie;ze Španělska
+Kam Cyril a Metoděj přišli?;na Velkou Moravu;do Egypta;do Ameriky
+Kdo byla babička svatého Václava?;Ludmila;Libuše;Eliška
+Kdo je patronem české země?;svatý Václav;Jan Žižka;Rudolf II.
+Který svátek slavíme 28. září?;Den české státnosti;Vánoce;Nový rok
+Jak se jmenoval rod prvních českých knížat a králů?;Přemyslovci;Habsburkové;Lucemburkové
+Kdo nechal postavit kamenný most v Praze?;Karel IV.;Jan Žižka;Libuše
+Kdo založil univerzitu v Praze?;Karel IV.;Jan Hus;Rudolf II.
+Který hrad dal Karel IV. postavit pro korunní poklad?;Karlštejn;Bouzov;Špilberk
+Jak se jmenoval otec Karla IV.?;Jan Lucemburský;svatý Václav;Jiří z Poděbrad
+Kde jsou uložené české korunovační klenoty?;na Pražském hradě;v Brně;na Karlštejně
+Kdo žil na středověkém hradě?;pán hradu a služebníci;faraon;gladiátoři
+Co chránilo rytíře v boji?;brnění;skafandr;kabát
+Co byla lidomorna?;hradní vězení;hradní kuchyně;stáj
+Jak se dostal člověk přes hradní příkop?;po padacím mostě;metrem;výtahem
+Kdo ve středověku opisoval knihy?;mniši;rytíři;kováři
+Kdo vynalezl v Evropě knihtisk?;Gutenberg;Edison;Kolumbus
+Kdo byl Jan Hus?;kazatel;král;cestovatel
+Co se stalo Janu Husovi v roce 1415?;byl upálen;stal se králem;objevil Ameriku
+Jak se říkalo stoupencům Jana Husa?;husité;Keltové;Vikingové
+Kdo byl slavný husitský vojevůdce?;Jan Žižka;Karel IV.;Napoleon
+Co měl Jan Žižka přes oko?;pásku;brýle;nic
+Z čeho husité stavěli hradbu?;z vozů;z ledu;z knih
+Který král byl zvolen z českých pánů?;Jiří z Poděbrad;Karel IV.;Rudolf II.
+Kdo připlul v roce 1492 do Ameriky?;Kryštof Kolumbus;Neil Armstrong;Marco Polo
+Která plodina k nám přišla z Ameriky?;brambory;pšenice;jablka
+Kdo byli Vikingové?;mořeplavci ze severu;římští vojáci;čínští mniši
+Který císař sbíral umění v Praze?;Rudolf II.;Julius Caesar;Napoleon
+Ve kterém městě bylo v roce 1621 popraveno 27 českých pánů?;v Praze;v Brně;ve Vídni
+Která válka začala po pražské defenestraci?;třicetiletá;stoletá;druhá světová
+Co znamená defenestrace?;vyhození z okna;hostina;korunovace
+Kdo je „učitel národů“?;Jan Amos Komenský;Jan Žižka;Karel IV.
+Která panovnice zavedla povinnou školu?;Marie Terezie;Libuše;kněžna Ludmila
+Která bitva byla roku 1805 u Brna?;u Slavkova;na Bílé hoře;u Lipan
+Kdo vyhrál bitvu u Slavkova?;Napoleon;Jan Žižka;Caesar
+Kdo napsal Babičku?;Božena Němcová;Karel Čapek;Jan Hus
+Kdo složil Mou vlast?;Bedřich Smetana;Mozart;Karel Čapek
+Které divadlo stavěli Češi ze sbírek?;Národní divadlo;Koloseum;loutkové divadlo
+Co pohánělo první vlaky?;pára;elektřina;benzín
+Kdo proslul žárovkou?;Edison;Gutenberg;Kolumbus
+Jak se jmenovali bratři, kteří první řídili letadlo?;Wrightovi;Čapkovi;Grimmové
+Co vymyslel František Křižík?;obloukovou lampu;telefon;knihtisk
+Ve kterém roce vzniklo Československo?;1918
+Který svátek je 28. října?;vznik Československa;Den dětí;Vánoce
+Kdo byl první československý prezident?;T. G. Masaryk;Václav Havel;Edvard Beneš
+Které slovo dal světu Karel Čapek?;robot;pistole;kobliha
+Kdy začala první světová válka?;1914;1939;1805
+Kdy začala druhá světová válka?;1939;1914;1968
+Kdy skončila druhá světová válka v Evropě?;1945;1918;1989
+Jaký den si připomínáme 8. května?;Den vítězství;Den matek;Nový rok
+Co se stalo 17. listopadu 1989?;začala sametová revoluce;skončila válka;vzniklo Rakousko
+Kdo se stal prezidentem po sametové revoluci?;Václav Havel;T. G. Masaryk;Karel IV.
+Co padlo v Berlíně v roce 1989?;zeď;most;hrad
+Ve kterém roce vznikla samostatná Česká republika?;1993
+Na které dva státy se rozdělilo Československo?;Česko a Slovensko;Česko a Polsko;Čechy a Moravu
+Kam Česko vstoupilo v roce 2004?;do Evropské unie;do Ameriky;do Rakouska
+Který vynález je nejmladší?;chytrý telefon;žárovka;knihtisk
+Který vynález je nejstarší?;kolo;letadlo;televize
+Čím se svítilo na středověkém hradě?;loučemi a svíčkami;žárovkami;baterkou

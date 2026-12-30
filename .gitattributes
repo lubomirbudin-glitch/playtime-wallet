@@ -1,0 +1,9 @@
+* -text
+# Pracovní poznámky a předlohy, do veřejného repa nejdou. Viz tools/verejne.sh.
+docs/ZKOUSKA-* export-ignore
+docs/INSTALACE-KROK-* export-ignore
+docs/PRUVODCE-navrh.md export-ignore
+docs/nahled-pruvodce.png export-ignore
+*_ai_tutor_*.png export-ignore
+tools/vyrez.py export-ignore
+tools/verejne.sh export-ignore

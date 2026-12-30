@@ -1,0 +1,10 @@
+Penezenka.zip
+build/
+*.exe
+*.dll
+*.pdb
+pin.txt
+stav.txt
+/zaznam.txt
+povolene.ini
+tajna-slova.txt

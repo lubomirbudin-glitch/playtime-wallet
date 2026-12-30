@@ -1,0 +1,109 @@
+# název: Logika
+# id: logika
+# verze: 1
+# autor: Časová peněženka
+# věk: 8-10
+# licence: CC BY-SA 4.0
+# popis: Řady, hádanky, třídění a usuzování.
+# závěrečný úkol: Vymysli dvě vlastní hádanky nebo číselné řady. Napiš řešení a vysvětli, jak na ně přijít.
+Jaké číslo následuje: 2, 4, 6, 8, …;10
+Jaké číslo následuje: 1, 2, 4, 8, …;16
+Jaké číslo následuje: 30, 25, 20, 15, …;10
+Jaké číslo následuje: 1, 4, 9, 16, …;25
+Jaké číslo následuje: 1, 1, 2, 3, 5, …;8
+Jaké číslo následuje: 3, 6, 9, 12, …;15
+Jaké písmeno následuje: A, C, E, G, …;I;H;J
+Co mezi ostatní nepatří?;mrkev;jablko;hruška;švestka
+Co nepatří mezi ostatní?;židle;kladivo;pila;šroubovák
+Petr je starší než Jan. Jan je starší než Eva. Kdo je nejmladší?;Eva;Petr;Jan
+Včera bylo úterý. Co bude zítra?;čtvrtek;středa;pátek
+Pozítří bude neděle. Co je dnes?;pátek;sobota;čtvrtek
+Ptáček k hnízdu je jako včela k;úlu;medu;květu
+Ruka k rukavici je jako noha k;ponožce;čepici;koleni
+V závodě předběhneš druhého. Kolikátý jsi?;druhý;první;třetí
+V místnosti jsou 3 kočky a každá vidí 2 další. Kolik je tam koček?;3
+Co je těžší: kilo peří, nebo kilo železa?;stejně těžké;železo;peří
+Provaz rozstřihneš třikrát. Kolik máš kusů?;4
+Všechny guby jsou modré. Tohle je guba. Jakou má barvu?;modrou;červenou;nejde poznat
+Kolik různých dvojic můžou utvořit 3 kamarádi?;3
+Jaké číslo následuje: 5, 10, 15, 20, …;25
+Jaké číslo následuje: 10, 20, 30, 40, …;50
+Jaké číslo následuje: 4, 8, 12, 16, …;20
+Jaké číslo následuje: 7, 14, 21, 28, …;35
+Jaké číslo následuje: 100, 90, 80, 70, …;60
+Jaké číslo následuje: 50, 44, 38, 32, …;26
+Jaké číslo následuje: 64, 32, 16, 8, …;4
+Jaké číslo následuje: 3, 6, 12, 24, …;48
+Jaké číslo následuje: 1, 3, 9, 27, …;81
+Jaké číslo následuje: 1, 2, 4, 7, 11, …;16
+Jaké číslo následuje: 2, 3, 5, 8, 12, …;17
+Jaké číslo následuje: 1, 10, 2, 20, 3, …;30
+Jaké číslo následuje: 9, 1, 8, 2, 7, …;3
+Jaké číslo následuje: 11, 22, 33, 44, …;55
+Jaké číslo chybí: 6, 12, __, 24, 30;18
+Jaké číslo chybí: 40, 35, __, 25, 20;30
+Jaké číslo chybí: 1, 3, __, 7, 9;5
+Jaké písmeno následuje: A, B, D, E, G, …;H;F;I
+Jaké písmeno následuje: Z, Y, X, W, …;V;U;T
+Co následuje: ● ○ ● ○ ● …;○;●
+Co následuje: ▲ ▲ ■ ▲ ▲ ■ ▲ …;▲;■
+Co následuje: pondělí, středa, pátek, …;neděle;sobota;čtvrtek
+Co následuje: leden, březen, květen, …;červenec;červen;srpen
+Co mezi ostatní nepatří?;okurka;pes;kočka;králík
+Co mezi ostatní nepatří?;autobus;letadlo;vrtulník;balon
+Co mezi ostatní nepatří?;červená;kruh;čtverec;trojúhelník
+Co mezi ostatní nepatří?;kytara;fotbal;tenis;hokej
+Co mezi ostatní nepatří?;velryba;kapr;štika;pstruh
+Co mezi ostatní nepatří?;lžíce;kabát;čepice;šála
+Které číslo mezi ostatní nepatří?;7;4;8;10
+Které číslo mezi ostatní nepatří?;22;5;15;25
+Ryba k vodě je jako pták k;vzduchu;peří;vajíčku
+Den ke slunci je jako noc k;Měsíci;posteli;tmě
+Pes ke štěněti je jako kočka ke;kotěti;myši;mléku
+Oko k vidění je jako ucho k;slyšení;hlavě;náušnici
+Kuchař k jídlu je jako pekař k;chlebu;troubě;zástěře
+Horký ke studenému je jako velký k;malému;těžkému;teplému
+Kniha ke čtení je jako píseň k;poslouchání;psaní;papíru
+Kolo k cyklistovi je jako loď k;námořníkovi;moři;plachtě
+Eva je vyšší než Jana. Jana je vyšší než Iva. Kdo je nejvyšší?;Eva;Jana;Iva
+Auto je rychlejší než kolo. Vlak je rychlejší než auto. Co je nejpomalejší?;kolo;auto;vlak
+Tom doběhl před Filipem, ale za Adamem. Kdo z nich byl první?;Adam;Tom;Filip
+Červená krabice je těžší než modrá, modrá než žlutá. Která je nejlehčí?;žlutá;modrá;červená
+Dnes je pátek. Který den bude za týden?;pátek;čtvrtek;sobota
+Dnes je pondělí. Který den bude za 3 dny?;čtvrtek;středa;pátek
+Předevčírem bylo pondělí. Co je dnes?;středa;úterý;čtvrtek
+Zítra bude sobota. Co bylo včera?;čtvrtek;pátek;středa
+Který měsíc je dva měsíce po listopadu?;leden;prosinec;únor
+Ondrovi je 9 a sestře 6. Kolik bude sestře, až bude Ondrovi 15?;12
+Tátovi je 40 a synovi 10. O kolik let bude táta starší za 5 let?;30
+Maminka má 3 dcery a každá má jednoho bratra. Kolik má maminka dětí?;4
+Máš 5 jablek a 2 si vezmeš do ruky. Kolik jablek máš v ruce?;2
+Na větvi sedí 5 ptáků. Jeden odletí a dva přiletí. Kolik jich tam sedí?;6
+Hoří 10 svíček a 3 zfoukneš. Kolik jich ještě hoří?;7
+Které měsíce mají aspoň 28 dní?;všechny;jen únor;jen dlouhé
+Kolikrát napíšeš číslici 1, když napíšeš čísla od 1 do 12?;5
+Kolik řezů potřebuješ, abys tyč rozdělil na 5 kusů?;4
+Podél cesty stojí 6 stromů v řadě. Kolik je mezi nimi mezer?;5
+Jsi v řadě pátý zepředu i pátý zezadu. Kolik lidí stojí v řadě?;9
+V řadě je 7 dětí. Kolikátý je ten uprostřed?;čtvrtý;třetí;pátý
+Šnek vyleze přes den 3 m a v noci sjede 1 m. Jak vysoko je po 2 dnech a nocích?;4 m;6 m;5 m
+Hodíš jednou kostkou. Které číslo nemůže padnout?;7;6;1
+Hodíš dvěma kostkami a sečteš je. Jaký je největší možný součet?;12
+Hodíš dvěma kostkami a sečteš je. Jaký je nejmenší možný součet?;2
+Máš 2 trička a 3 kalhoty. Kolik různých oblečení složíš?;6
+V sáčku je 9 červených a 1 modrá kulička. Jakou nejspíš vytáhneš?;červenou;modrou;zelenou
+Máš bílé a černé ponožky. Kolik jich potmě vytáhneš, abys měl jistě pár?;3
+Čtyři kamarádi si podají ruce, každý s každým jednou. Kolik je to podání?;6
+Všichni psi mají rádi kosti. Rek je pes. Co víme?;Rek má rád kosti;Rek je hnědý;Rek má hlad
+Když svítí slunce, Ema jde ven. Slunce svítí. Co udělá Ema?;jde ven;zůstane doma;jde spát
+Žádná ryba nemá nohy. Bublina je ryba. Kolik má nohou?;žádnou;dvě;čtyři
+Někteří kluci hrají fotbal. Hraje ho určitě i Matěj?;nejde poznat;určitě ano;určitě ne
+Krabice není červená ani modrá. Je červená, modrá, nebo zelená. Jaká je?;zelená;modrá;červená
+Zrcadlo: zvedneš pravou ruku. Na které straně zrcadla ji vidíš?;vpravo;vlevo;nahoře
+Jdeš na sever a otočíš se čelem vzad. Kam jdeš?;na jih;na západ;na východ
+Otočíš se doprava čtyřikrát po čtvrtině. Kam se díváš?;kam na začátku;dozadu;doprava
+Hodiny ukazují 3:00. Jaký úhel svírají ručičky?;pravý;přímý;žádný
+Co váží víc?;kbelík vody;kbelík vzduchu;prázdný kbelík
+Myslím si číslo. Přičtu 5 a mám 12. Které to je?;7
+Myslím si číslo. Vynásobím ho dvěma a mám 18. Které to je?;9
+Myslím si číslo. Odečtu 4, zdvojnásobím a mám 10. Které to je?;9

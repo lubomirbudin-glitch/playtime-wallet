@@ -1,0 +1,90 @@
+# název: Internet
+# id: internet
+# verze: 1
+# autor: Časová peněženka
+# věk: 8-10
+# licence: CC BY-SA 4.0
+# popis: Jak funguje internet, hledání, stahování a bezpečné chování.
+# závěrečný úkol: Sepiš pět pravidel bezpečného internetu pro mladšího kamaráda a u každého vysvětli proč.
+Co je internet?;propojené počítače světa;jeden velký počítač;program ve Windows
+Čím si prohlížíš webové stránky?;prohlížečem;kalkulačkou;malováním
+Který program je prohlížeč?;Chrome;Excel;Malování
+Co je Google?;vyhledávač;celý internet;druh počítače
+Je Google totéž co internet?;ne, jen v něm hledá;ano;jen v mobilu
+Kam napíšeš adresu stránky?;do řádku nahoře;do Koše;do kalendáře
+Která adresa vypadá správně?;www.seznam.cz;www seznam cz;seznam@cz
+Co na konci adresy znamená .cz?;česká adresa;cizí zem;cena zdarma
+Co na konci adresy znamená .sk?;Slovensko;Španělsko;škola
+Co je webová stránka?;místo na internetu;kus papíru;součást myši
+Co je domovská stránka?;hlavní stránka webu;adresa tvého domu;poslední stránka
+Co dělá šipka zpět v prohlížeči?;vrátí předchozí stránku;smaže stránku;vypne počítač
+Co dělá kulatá šipka v prohlížeči?;načte stránku znovu;otočí obrázek;zavře okno
+Co je záložka v prohlížeči?;uložená oblíbená stránka;chyba stránky;reklama
+Co je panel (karta) v prohlížeči?;další otevřená stránka;platební karta;druh hry
+Která zkratka otevře nový panel?;Ctrl + T;Ctrl + S;Ctrl + Z
+Která zkratka zavře panel?;Ctrl + W;Ctrl + A;Ctrl + V
+Co napíšeš do vyhledávače, když chceš vědět, co žerou ježci?;co žere ježek;zvíře;ahoj Google
+Co pomůže, když vyhledávač nic dobrého nenajde?;zkusit jiná slova;křičet na něj;vypnout monitor
+Hledáš jen o městě Zlín. Co je nejlepší dotaz?;Zlín město historie;město;něco zajímavého
+Co znamená „Sponzorováno“ u výsledku hledání?;je to reklama;je to nejlepší;je to zakázané
+Je první výsledek hledání vždycky nejlepší?;ne;ano;jen ráno
+Co je Wikipedie?;encyklopedie od lidí;počítačová hra;obchod
+Kdo může psát na Wikipedii?;skoro kdokoliv;jen prezident;jen roboti
+K čemu je Wi-Fi heslo?;aby síť nepoužil cizí;aby šel rychleji proud;pro hezčí obraz
+Komu dáš heslo k domácí Wi-Fi?;komu dovolí rodiče;všem na ulici;napíšu ho na web
+Co je router?;krabička, co šíří internet;druh myši;webová stránka
+Co jsou mobilní data?;internet přes operátora;fotky v mobilu;kalendář
+Co spotřebuje nejvíc mobilních dat?;video;krátká zpráva;hodiny
+Jde video bez internetu, když je předem stažené?;ano;ne;jen v noci
+Internet nejde. Co zkusíš nejdřív?;zkontroluju Wi-Fi;rozeberu počítač;koupím nový
+Co znamená „online“?;připojený k internetu;vypnutý;rozbitý
+Co znamená „offline“?;bez připojení;velmi rychlý;zamčený
+Co je cloud?;úložiště na internetu;mrak v počítači;druh viru
+Kde jsou soubory uložené v cloudu?;na cizích počítačích;v oblacích;v kabelu
+Co je server?;počítač, co obsluhuje jiné;číšník v kavárně;druh klávesnice
+Co se stane, když klikneš na „Stáhnout“?;soubor se uloží k tobě;stránka se smaže;nic
+Kde ve Windows najdeš stažené soubory?;ve složce Stažené;v Koši;na klávesnici
+Odkud je nejlepší stáhnout program?;z webu jeho výrobce;z náhodné stránky;z reklamy
+Koho se zeptáš, než něco nainstaluješ?;rodičů;spoluhráče;nikoho
+Hra zdarma chce vypnout antivirus. Co uděláš?;nestáhnu ji;vypnu ho;pošlu ji dál
+Co je malware?;škodlivý program;měkká hračka;nová hra
+Co je spam?;nevyžádané zprávy;nová hra;druh hesla
+Co jsou cookies?;údaje, co si web uloží;sušenky v krabici;viry
+Proč se web ptá na cookies?;chce tvůj souhlas;nabízí sušenky;je rozbitý
+Co znamená zámeček nebo https u adresy?;přenos je šifrovaný;stránka je pravdivá;stránka je zdarma
+Může mít i podvodná stránka zámeček?;ano;ne;jen v Americe
+Která adresa je podezřelá?;seznarn.cz;seznam.cz;www.seznam.cz
+Co uděláš se stránkou, která tě vyděsí?;zavřu ji a řeknu to;pošlu ji kamarádům;budu to tajit
+Vyskočí okno a nejde zavřít. Co uděláš?;zavolám rodiče;kliknu na všechno;zadám heslo
+Co je osobní údaj?;moje adresa;název hry;počasí
+Co je bezpečné napsat cizím na internet?;oblíbenou barvu;adresu domů;název školy
+Co nepatří na internet?;fotka klíčů od domu;recept na buchty;vtip o slonovi
+Co je přezdívka?;vymyšlené jméno;celé jméno;heslo
+Která přezdívka je nejbezpečnější?;ModryDrak;JanNovakBrno9;Honza_ZS_Lesni
+Co se stane s fotkou, kterou dáš na internet?;může se šířit dál;za den zmizí;nikdo ji neuvidí
+Smažeš fotku z internetu. Je určitě pryč?;ne, někdo ji může mít;ano;jen v neděli
+Co je digitální stopa?;co po sobě necháš na webu;otisk boty;prasklý displej
+Hráč tvrdí, že je mu 10. Víš to jistě?;ne;ano;když má obrázek dítěte
+Cizí hráč chce přejít do soukromého chatu. Co uděláš?;odmítnu a řeknu to doma;přejdu tam;pošlu fotku
+Cizí na internetu řekne „nikomu to neříkej“. Co uděláš?;řeknu to rodičům;budu mlčet;poděkuju mu
+Co je kyberšikana?;ubližování přes internet;počítačová hra;druh viru
+Spolužákovi se v chatu posmívají. Co uděláš?;zastanu se ho a řeknu to;přidám se;pošlu to dál
+Co si schováš, když ti někdo vyhrožuje?;snímek obrazovky;nic;jeho heslo
+Jak zastavíš zprávy od otravného hráče?;zablokuju ho;pošlu mu heslo;budu mu nadávat
+Napsal bys do chatu něco, co bys neřekl do očí?;ne, platí stejná slušnost;ano;když mě nikdo nezná
+Komentář PSANÝ CELÝ VELKÝMI PÍSMENY působí jako;křik;šepot;pochvala
+Na jakou linku můžeš zavolat, když tě něco trápí?;Linka bezpečí;počasí;taxi
+Jaké číslo má Linka bezpečí?;116 111;150;112
+Smíš použít cizí obrázek jako svůj?;ne, má autora;ano, vždycky;když je hezký
+Co napíšeš k převzatému obrázku do referátu?;odkud je;kolik stál;nic
+Co je autorské právo?;chrání dílo autora;dovolí vše kopírovat;druh hesla
+Co je streamování?;přehrávání přes internet;tisk fotek;psaní dopisu
+Kdo vydělává na videích zdarma?;stránka díky reklamám;nikdo;jen diváci
+Proč ti web nabízí pořád další video?;abys na něm zůstal;má tě rád;je rozbitý
+Jak poznáš, že je čas dát si pauzu?;pálí mě oči;svítí monitor;hraje hudba
+Co znamená hvězdička nebo „povinné“ u políčka?;musí se vyplnit;je to výhra;je to vtip
+Web chce tvoje datum narození. Co uděláš?;zeptám se rodičů;hned ho vyplním;vymyslím si heslo
+Co je QR kód?;čtverec, co skrývá odkaz;druh křížovky;číslo karty
+Je bezpečné načíst každý QR kód?;ne, může vést kamkoliv;ano;jen barevný
+Co je aktualizace?;vylepšení programu;smazání programu;nová klávesnice
+Proč instalovat aktualizace?;opravují díry;je to povinná hra;zvětší monitor

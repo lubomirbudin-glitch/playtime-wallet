@@ -1,0 +1,108 @@
+# název: Vesmír
+# id: vesmir
+# verze: 1
+# autor: Časová peněženka
+# věk: 8-10
+# licence: CC BY-SA 4.0
+# popis: Planety, hvězdy, Měsíc a lety do vesmíru.
+# závěrečný úkol: Naplánuj výpravu na jednu planetu nebo měsíc. Co tam posádku čeká a co si musí vzít s sebou?
+Která planeta je druhá od Slunce?;Venuše;Mars;Jupiter
+Která planeta je čtvrtá od Slunce?;Mars;Země;Saturn
+Která planeta je nejdál od Slunce?;Neptun;Uran;Saturn
+Která planeta je nejmenší?;Merkur;Mars;Venuše
+Která planeta je nejteplejší?;Venuše;Merkur;Mars
+Která planeta má Velkou rudou skvrnu?;Jupiter;Mars;Neptun
+Co je Velká rudá skvrna na Jupiteru?;obrovská bouře;sopka;moře
+Která planeta jako by při oběhu ležela na boku?;Uran;Země;Mars
+Na které planetě žijeme?;na Zemi;na Marsu;na Venuši
+Proč je Mars červený?;má v půdě rez;hoří;rostou tam růže
+Která planeta je plynný obr?;Jupiter;Mars;Země
+Která planeta má pevný povrch?;Mars;Jupiter;Saturn
+Mezi kterými planetami obíhá Země?;Venuší a Marsem;Marsem a Jupiterem;Merkurem a Venuší
+Z čeho jsou hlavně prstence Saturnu?;z ledu a kamení;z ohně;ze zlata
+Která planeta nemá žádný měsíc?;Venuše;Země;Jupiter
+Kolik měsíců má Země?;1
+Kolik měsíců má Mars?;2
+Co je Pluto?;trpasličí planeta;hvězda;měsíc Země
+Kolik planet má sluneční soustava kromě Země?;7
+Které těleso je ve sluneční soustavě největší?;Slunce;Jupiter;Země
+Která hvězda je nejblíž Zemi?;Slunce;Polárka;Sírius
+Kolem čeho obíhá Země?;kolem Slunce;kolem Měsíce;kolem Marsu
+Z čeho je hlavně Slunce?;z vodíku a hélia;z kamení;ze železa
+Smíš se dívat přímo do Slunce?;ne, poškodí to oči;ano, kdykoliv;ano, dalekohledem
+Jak dlouho letí světlo ze Slunce na Zemi?;asi 8 minut;asi 8 hodin;asi 8 dní
+Proč se střídá den a noc?;Země se otáčí;Slunce zhasíná;Měsíc zakryje Slunce
+Proč se střídají roční období?;zemská osa je šikmo;Slunce slábne;fouká vítr
+Co je hvězda?;žhavá koule plynu;kus ledu;lesklý kámen
+Proč ve dne nevidíme hvězdy?;obloha je moc jasná;hvězdy zhasnou;hvězdy odletí
+Které hvězdy jsou nejžhavější?;modré;červené;žluté
+Která hvězda ukazuje sever?;Polárka;Slunce;Sírius
+Co je souhvězdí?;obrazec z hvězd;druh rakety;skupina planet
+Ve kterém souhvězdí najdeš Velký vůz?;Velká medvědice;Orion;Labuť
+Kolik jasných hvězd tvoří Velký vůz?;7
+Jak se jmenuje naše galaxie?;Mléčná dráha;Andromeda;Velký vůz
+Co je galaxie?;obrovské množství hvězd;jedna planeta;jedna raketa
+Co z toho je největší?;galaxie;planeta;měsíc
+Co z toho je nejmenší?;Měsíc;Země;Slunce
+Co je světelný rok?;vzdálenost;doba;jasnost
+Co nejrychleji cestuje vesmírem?;světlo;raketa;zvuk
+Co je černá díra?;místo s obří přitažlivostí;tunel v Měsíci;tmavá planeta
+Co z černé díry neunikne?;ani světlo;jen kameny;jen rakety
+Co je kometa?;těleso z ledu a prachu;malá hvězda;kosmická loď
+Co má kometa, když letí blízko Slunce?;ohon;křídla;prstenec
+Co je „padající hvězda“?;kousek z vesmíru, co hoří;opravdová hvězda;letadlo
+Jak se jmenuje kámen z vesmíru, který dopadne na Zem?;meteorit;asteroid;satelit
+Kde je hlavní pás planetek?;mezi Marsem a Jupiterem;kolem Země;za Neptunem
+Co vznikne na Měsíci po dopadu kamene?;kráter;jezero;sopka
+Kdy je Měsíc celý osvětlený?;v úplňku;v novu;v první čtvrti
+Jak se říká fázi, kdy Měsíc není vidět?;nov;úplněk;srpek
+Za jak dlouho Měsíc oběhne Zemi?;asi za měsíc;asi za den;asi za rok
+Na Měsíci bys vážil méně, protože má;menší přitažlivost;víc vzduchu;víc vody
+Je na Měsíci vzduch k dýchání?;ne;ano;jen ve dne
+Co způsobuje Měsíc na mořích?;příliv a odliv;sníh;bouřky
+Co se děje při zatmění Slunce?;Měsíc zakryje Slunce;Slunce zhasne;Země zakryje Slunce
+Co se děje při zatmění Měsíce?;je ve stínu Země;je za Sluncem;přestane obíhat
+Ve kterém roce přistáli lidé poprvé na Měsíci?;1969;1918;2001
+Jak se jmenovala mise prvních lidí na Měsíci?;Apollo 11;Sputnik 1;Vostok 1
+Kdo šel po Měsíci hned po Armstrongovi?;Buzz Aldrin;Jurij Gagarin;Vladimír Remek
+Kdo byl první Čech ve vesmíru?;Vladimír Remek;Jan Žižka;Emil Zátopek
+Která žena letěla do vesmíru první?;Valentina Těreškovová;Marie Curie;Sally Ride
+Jak se jmenoval pes, který první obletěl Zemi?;Lajka;Rex;Lassie
+Jak se jmenovala první umělá družice Země?;Sputnik 1;Apollo 11;Hubble
+Co je ISS?;vesmírná stanice;planeta;raketa na Mars
+Za jak dlouho ISS obletí Zemi?;asi za 90 minut;asi za 9 dní;asi za rok
+Co astronauti na ISS dělají?;pokusy;těží zlato;pěstují krávy
+Proč se astronauti na stanici vznášejí?;padají kolem Země;jsou nafouknutí;fouká tam vítr
+Proč astronauti na stanici cvičí?;aby jim nezeslábly svaly;aby zhubli;z nudy
+Jak astronauti na stanici spí?;ve spacáku u stěny;ve vaně;vestoje na podlaze
+Co astronaut potřebuje venku ve vesmíru?;skafandr;plavky;deštník
+Proč je ve vesmíru ticho?;není tam vzduch;všichni spí;je tam zima
+Co je raketa?;stroj, který létá do kosmu;druh hvězdy;dalekohled
+Co žene raketu nahoru?;plyny z motoru;vrtule;křídla
+Jak se počítá před startem rakety?;pozpátku;po desítkách;vůbec
+Čím pozorujeme vzdálené hvězdy?;dalekohledem;mikroskopem;teploměrem
+Co je Hubble?;dalekohled ve vesmíru;planeta;první raketa
+Jak se jmenuje dalekohled vypuštěný v roce 2021?;James Webb;Apollo;Sputnik
+Jak se říká vědci, který zkoumá hvězdy?;astronom;geolog;kuchař
+Jak se jmenuje dům s velkým dalekohledem?;hvězdárna;rozhledna;zvonice
+Kde se promítá hvězdná obloha na kopuli?;v planetáriu;v akváriu;v aréně
+Co je vozítko Perseverance?;robot na Marsu;auto na Měsíci;raketa
+Byli už lidé na Marsu?;ne;ano;ano, dvakrát
+Jak se jmenuje nejvyšší sopka na Marsu?;Olympus Mons;Etna;Sněžka
+K čemu slouží umělé družice?;předpověď počasí i navigace;svítí na cestu;vyrábějí déšť
+Co využívá navigace v telefonu?;družice;hvězdy;Měsíc
+Kdo řekl, že Země obíhá kolem Slunce?;Mikuláš Koperník;Kryštof Kolumbus;Karel IV.
+Kdo pozoroval dalekohledem měsíce Jupiteru?;Galileo Galilei;Neil Armstrong;Jan Hus
+Který hvězdář pracoval v Praze u Rudolfa II.?;Tycho Brahe;Isaac Newton;Galileo Galilei
+Jaký tvar má Země?;skoro koule;placka;krychle
+Co chrání Zemi před částí záření ze Slunce?;ovzduší;oceány;lesy
+Jak se jmenuje vrstva vzduchu kolem Země?;atmosféra;galaxie;kráter
+Čeho je na povrchu Země nejvíc?;vody;pouště;lesů
+Co udrží Měsíc u Země?;přitažlivost;provaz;vítr
+Co je polární záře?;světlo na obloze;požár lesa;zatmění
+Co polární záři způsobuje?;částice ze Slunce;světla měst;Měsíc
+Co je exoplaneta?;planeta u jiné hvězdy;zničená planeta;druhý Měsíc
+Našli jsme už život mimo Zemi?;zatím ne;ano, na Marsu;ano, na Měsíci
+Co je supernova?;výbuch hvězdy;nová raketa;malá planeta
+Jak vznikl vesmír podle vědců?;velkým třeskem;z komety;z černé díry
+Jak starý je asi vesmír?;skoro 14 miliard let;asi 2000 let;asi milion let

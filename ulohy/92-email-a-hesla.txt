@@ -1,0 +1,88 @@
+# název: E-mail a hesla
+# id: email-a-hesla
+# verze: 1
+# autor: Časová peněženka
+# věk: 8-10
+# licence: CC BY-SA 4.0
+# popis: Jak napsat e-mail, poznat podvod a chránit účet.
+# závěrečný úkol: Vymysli podvodný e-mail a ukaž, podle čeho se pozná. Adresy a jména si vymysli, skutečné heslo nepiš.
+Co je e-mail?;elektronický dopis;druh hry;část klávesnice
+Co musí mít každá e-mailová adresa?;zavináč;mezeru;otazník
+Která e-mailová adresa je napsaná správně?;tom@priklad.cz;tom.priklad.cz;tom @ priklad
+Co je v adrese za zavináčem?;kde poštu máš;heslo;tvůj věk
+S kým si založíš první e-mail?;s rodiči;s cizím hráčem;s nikým
+Která nová adresa prozradí nejméně?;modrydrak27@…;jan.novak.17@…;honza.brno.zs@…
+Co patří do políčka „Komu“?;adresa příjemce;moje heslo;text zprávy
+Co patří do políčka „Předmět“?;o čem zpráva je;celá zpráva;adresa domů
+Který předmět je nejlepší pro učitelku?;Omluvenka – Tom Novák;Ahoj;???
+Čím začneš e-mail učitelce?;Dobrý den;Čau;Hej ty
+Co napíšeš na konec e-mailu?;svoje jméno;svoje heslo;nic, uhodnou to
+Co je příloha?;soubor poslaný s e-mailem;druhá adresa;podpis
+Jaká ikona znamená přílohu?;kancelářská sponka;koš;lupa
+Co zkontroluješ před odesláním?;komu to jde;barvu myši;počasí
+Co znamená „Odpovědět“?;napsat zpět odesílateli;smazat e-mail;poslat všem
+Co znamená „Přeposlat“?;poslat zprávu dál;vrátit čas;vytisknout
+Co znamená „Odpovědět všem“?;dostanou to všichni;dostane to jeden;zpráva se smaže
+Co je kopie (Kopie, Cc)?;pošle to i dalším lidem;zkopíruje heslo;udělá zálohu
+Kde najdeš nové e-maily?;v doručené poště;v konceptech;v Koši
+Co je koncept?;neodeslaná zpráva;ztracená zpráva;reklama
+Kam chodí nevyžádaná pošta?;do složky Spam;do Konceptů;na plochu
+Čekáš e-mail a nepřišel. Kam se ještě podíváš?;do Spamu;do Kalkulačky;pod stůl
+Jde odeslaný e-mail vždycky vzít zpět?;ne;ano;když poprosím
+E-mail tvrdí: „Vyhráli jste milion!“ Co to je?;nejspíš podvod;výhra;pozdrav z banky
+E-mail píše „klikni do 5 minut, jinak smažeme účet“. Proč spěchá?;chce, abys nepřemýšlel;pomáhá ti;má hlad
+Co je phishing?;podvod, co loví hesla;chytání ryb;počítačová hra
+Banka píše, ať pošleš heslo e-mailem. Co uděláš?;nepošlu, řeknu to doma;pošlu ho;pošlu půlku
+Podle čeho poznáš podvodný e-mail?;divná adresa a spěch;má předmět;přišel ráno
+Kamarád ti pošle divný odkaz bez vysvětlení. Co uděláš?;zeptám se ho jinak;kliknu;pošlu ho dál
+Co uděláš se spamem?;smažu ho;odpovím na něj;pošlu ho všem
+Klikl jsi na podvodný odkaz. Co teď?;hned to řeknu rodičům;budu to tajit;kliknu znovu
+K čemu je heslo?;chrání můj účet;zrychlí počítač;zdobí stránku
+Co je uživatelské jméno?;kdo se přihlašuje;tajný kód;název počítače
+Co z toho je tajné?;heslo;uživatelské jméno;název webu
+Jaké heslo je nejlepší?;dlouhé;krátké;žádné
+Které z těchto hesel uhodne cizí nejhůř?;lampa tygr vlak med;tom123;heslo
+Které heslo je nejslabší?;123456;Mrkev7 plave!;kolo sova dest ryba
+Jak si snadno vymyslíš dlouhé heslo?;spojím několik slov;napíšu své jméno;opakuji jedničku
+Proč nepoužít jako heslo jméno psa?;dá se uhodnout;je moc dlouhé;pes by se zlobil
+Proč nepoužít jako heslo datum narození?;ostatní ho znají;je moc těžké;nejde napsat
+Kolik znaků je pro heslo lepších?;16;8;4
+Je „heslo123“ dobré heslo?;ne;ano;jen pro hry
+Proč mít na každém webu jiné heslo?;únik neotevře vše;je to zábava;web to nepozná
+Unikne ti heslo z jedné hry. Co uděláš?;změním ho;nechám ho být;řeknu ho dál
+Heslo z knížky už zná celý svět. Smíš ho použít?;ne, vymyslím vlastní;ano;když je hezké
+Kam si uložit hodně hesel?;do správce hesel;na lísteček na monitor;do chatu
+Co je správce hesel?;program, co je hlídá;člověk ve škole;druh viru
+Kdo může znát tvoje hesla?;rodiče;nejlepší kamarád;nikdo ani doma
+Kamarád ti kouká na klávesnici. Co uděláš?;poprosím ho, ať se otočí;píšu nahlas;přečtu mu heslo
+„Technik“ v chatu chce heslo. Dáš mu ho?;ne, pravý ho nechce;ano;jen první polovinu
+Co je dvoufázové ověření?;heslo a ještě kód;dvě stejná hesla;dva monitory
+Proč pomáhá dvoufázové ověření?;samo heslo nestačí;je rychlejší;je barevné
+Přišel ti kód, i když se nepřihlašuješ. Co to znamená?;zkouší to někdo cizí;vyhrál jsem;nic to není
+Cizí člověk chce přeposlat kód z SMS. Co uděláš?;nepošlu ho;pošlu ho;pošlu mu fotku
+Co uděláš na cizím počítači po skončení?;odhlásím se;jen zavřu víko;nechám to otevřené
+Nabídne se „Zapamatovat heslo“ na školním počítači. Co zvolíš?;Ne;Ano;Je to jedno
+Co je PIN?;krátký číselný kód;jméno počítače;druh e-mailu
+Který PIN je nejhorší?;1234;7093;5826
+Jak zamkneš počítač ve Windows?;Windows + L;Windows + E;Ctrl + C
+Kdy zamkneš počítač?;když od něj odcházím;když hraju;nikdy
+Zapomněl jsi heslo. Na co klikneš?;Zapomenuté heslo;Nová hra;Odeslat
+Kam obvykle přijde odkaz na nové heslo?;na můj e-mail;do novin;sousedovi
+Proč je důležité chránit hlavně e-mail?;obnoví se přes něj účty;je barevný;stojí hodně peněz
+Co udělá odemknutí otiskem prstu?;pozná mě podle prstu;vyčistí displej;udělá fotku
+Co je účet na webu?;můj profil s přihlášením;účtenka;reklama
+Potřebuje každá stránka účet?;ne;ano;jen česká
+Co uděláš s účtem, který už nechceš?;poprosím o zrušení;dám ho cizímu;napíšu heslo na web
+Od kolika let je většina sociálních sítí?;od 13;od 5;od 8
+Smíš si při registraci přidat roky?;ne;ano;když nikdo nekouká
+Kdy je dobré heslo změnit?;když ho někdo zjistil;každou hodinu;nikdy
+Kamarád ti řekl svoje heslo. Co je správné?;poradit mu, ať ho změní;vyzkoušet ho;říct ho dál
+Smíš se přihlásit na cizí účet bez dovolení?;ne;ano;když znám heslo
+Tajná kontrolní otázka: „Jméno mazlíčka?“ Proč je slabá?;ví to hodně lidí;je dlouhá;je v angličtině
+Heslo s velkými i malými písmeny. Je „Tygr“ totéž co „tygr“?;ne;ano;jen v e-mailu
+Heslo nejde zadat, i když je správně. Co zkontroluješ?;Caps Lock;hlasitost;tapetu
+Z čeho heslo vymyslíš nejlépe?;z náhodných slov;ze jména školy;z telefonního čísla
+Co znamenají tečky místo hesla?;schovávají ho;heslo je chybné;je prázdné
+E-mail od „Ředitele“ má adresu xk77@hra.biz. Co to je?;nejspíš podvod;pravý ředitel;chyba klávesnice
+Jaká e-mailová zpráva je slušná?;s pozdravem a prosbou;SAMÁ VELKÁ PÍSMENA;s nadávkou
+Má se do e-mailu psát číslo karty?;ne;ano;jen v pátek

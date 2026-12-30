@@ -1,0 +1,149 @@
+# název: Počítače
+# id: pocitace
+# verze: 1
+# autor: Časová peněženka
+# věk: 8-10
+# licence: CC BY-SA 4.0
+# popis: Jak funguje počítač, práce se soubory, bezpečnost a první kroky v programování.
+# závěrečný úkol: Napiš krok za krokem návod pro kamaráda, jak na počítači něco udělat. Třeba uložit obrázek do složky.
+Která zkratka kopíruje označený text?;Ctrl + C;Ctrl + V;Ctrl + Z
+Která zkratka vloží zkopírovaný text?;Ctrl + V;Ctrl + C;Ctrl + S
+Která zkratka vrátí poslední krok zpátky?;Ctrl + Z;Ctrl + P;Ctrl + A
+Která zkratka uloží soubor?;Ctrl + S;Ctrl + X;Ctrl + F
+Co dělá Ctrl + F?;hledá text;tiskne;zavírá okno
+Komu můžeš říct svoje heslo?;rodičům;kamarádovi ze hry;komukoliv
+Které heslo je nejsilnější?;Zebra7-lampa-kolo;123456;heslo
+Cizí člověk na internetu chce tvoji adresu. Co uděláš?;řeknu to rodičům;pošlu mu ji;pošlu mu fotku
+Vyskočí okno „Vyhrál jsi telefon!“. Co to asi je?;podvod;výhra;dárek od školy
+Která věc je vstupní zařízení?;klávesnice;monitor;reproduktor
+Která věc je výstupní zařízení?;monitor;myš;mikrofon
+Co je mozek počítače?;procesor;monitor;kabel
+Kde zůstanou soubory i po vypnutí počítače?;na disku;v paměti RAM;v monitoru
+Kterou koncovku má obrázek?;.png;.mp3;.exe
+Kterou koncovku má hudba?;.mp3;.jpg;.txt
+Robot stojí k severu a otočí se vpravo. Kam se dívá?;na východ;na západ;na jih
+Program: opakuj 4× (krok, otoč se o 90°). Co robot obejde?;čtverec;kruh;trojúhelník
+x = 3, pak x = x + 2. Kolik je x?;5
+Když prší, vezmi deštník. Neprší. Co z příkazu uděláš?;nic;vezmu deštník;půjdu spát
+Co je v programu cyklus?;opakování příkazů;chyba;obrázek
+Kolik bitů má jeden bajt?;8
+Je všechno na internetu pravda?;ne;ano;jen videa
+Která zkratka vystřihne označený text?;Ctrl + X;Ctrl + C;Ctrl + P
+Která zkratka označí všechno?;Ctrl + A;Ctrl + O;Ctrl + X
+Která zkratka otevře tisk?;Ctrl + P;Ctrl + T;Ctrl + S
+Která zkratka ve Windows přepíná mezi okny?;Alt + Tab;Ctrl + S;Shift + A
+Která zkratka vrátí to, co jsi zrušil přes Ctrl + Z?;Ctrl + Y;Ctrl + B;Ctrl + C
+Která klávesa maže znak před kurzorem?;Backspace;Enter;Shift
+Která klávesa maže znak za kurzorem?;Delete;Tab;Esc
+Která klávesa začne nový řádek?;Enter;Esc;Ctrl
+Která klávesa udělá mezeru?;mezerník;Tab;Alt
+Která klávesa píše velké písmeno, když ji držíš?;Shift;Ctrl;Esc
+Která klávesa zapne psaní samých velkých písmen?;Caps Lock;Num Lock;Enter
+Která klávesa často zavře nabídku nebo okénko?;Esc;Shift;mezerník
+Které zařízení tiskne na papír?;tiskárna;skener;monitor
+Které zařízení převede papír do počítače?;skener;tiskárna;reproduktor
+Čím počítač slyší tvůj hlas?;mikrofonem;reproduktorem;kamerou
+Čím počítač přehrává zvuk?;reproduktorem;mikrofonem;klávesnicí
+Co posílá obraz na videohovor?;kamera;tiskárna;sluchátka
+Kde má počítač rozdělanou práci, dokud běží?;v paměti RAM;v monitoru;v myši
+Co se stane s neuloženou prací, když vypadne proud?;může se ztratit;vytiskne se;sama se pošle
+Co dělá grafická karta?;počítá obraz;ukládá soubory;chladí byt
+Na co je v počítači větrák?;chladí součástky;vyrábí proud;zesiluje zvuk
+Co je Windows?;operační systém;hra;prohlížeč
+Co je webový prohlížeč?;Firefox;Windows;Word
+Co je složka v počítači?;místo pro soubory;druh obrázku;tlačítko
+Kterou koncovku má video?;.mp4;.png;.txt
+Kterou koncovku má obyčejný text?;.txt;.mp3;.jpg
+Kterou koncovku má fotka?;.jpg;.mp3;.txt
+Kterou koncovku má program ve Windows?;.exe;.png;.mp4
+Co z toho zabere na disku nejvíc místa?;celý film;krátký text;jedna fotka
+Co je větší?;1 gigabajt;1 megabajt;1 kilobajt
+Co je menší než megabajt?;kilobajt;gigabajt;terabajt
+Kam se přesune smazaný soubor z plochy?;do Koše;na internet;do tiskárny
+Co znamená „stáhnout soubor“?;uložit z internetu;smazat ho;vytisknout ho
+Co znamená „nahrát na internet“?;poslat ze svého počítače;smazat z počítače;vypnout počítač
+Co dělá Wi-Fi?;připojí bez kabelu;nabíjí baterii;čistí disk
+Čím začíná adresa zabezpečené stránky?;https;www;html
+Který znak je v každé e-mailové adrese?;@;%;&
+Co je odkaz na webové stránce?;klikneš a jdeš jinam;druh viru;heslo
+Kde si ověříš, jestli je zpráva pravdivá?;ve více zdrojích;v reklamě;nikde to nejde
+Co je počítačový virus?;škodlivý program;nemoc z obrazovky;rozbitá myš
+Co chrání počítač před viry?;antivirus;větrák;tapeta
+Přišel e-mail od neznámého s přílohou. Co uděláš?;neotevřu ji;otevřu ji;pošlu ji dál
+Kamarád ze hry chce tvoje heslo. Co uděláš?;neřeknu ho;řeknu ho;napíšu ho do chatu
+Někdo ti na internetu píše ošklivé věci. Co uděláš?;řeknu to rodičům;budu to tajit;pošlu mu adresu
+Neznámý z internetu se chce sejít. Co uděláš?;řeknu to rodičům;půjdu sám;pošlu mu adresu
+Hra chce číslo karty rodičů. Co uděláš?;zeptám se rodičů;opíšu ho z karty;zeptám se spoluhráče
+Smíš dát na internet fotku kamaráda?;jen když souhlasí;vždycky;když spí
+Máš mít na všechno stejné heslo?;ne;ano;jen na hry
+Co z toho nemá být v hesle?;moje jméno;číslice;velké písmeno
+Jak se jmenuje druhý krok přihlášení?;kód z telefonu;nová tapeta;hlasitost
+Stránka píše „máš virus, volej hned“. Co to asi je?;podvod;pomoc;hra
+Umělá inteligence ti odpoví. Je to vždycky pravda?;ne, může se splést;ano, vždycky;jen v angličtině
+Co je algoritmus?;postup krok za krokem;část monitoru;druh myši
+Co je z těchto věcí nejvíc jako algoritmus?;recept na bábovku;obrázek kočky;barva zdi
+Co je chyba v programu?;bug;byte;boot
+Co je proměnná?;krabička na hodnotu;druh obrazovky;zvuk
+Co dělá podmínka „když“ v programu?;rozhoduje;opakuje;kreslí
+x = 5, pak x = x − 1. Kolik je x?;4
+x = 2, pak x = x · 3. Kolik je x?;6
+a = 4, b = 3. Kolik je a + b?;7
+body = 10, pak body = body + 5 a ještě jednou + 5. Kolik je body?;20
+Program: opakuj 3× (napiš AHOJ). Kolikrát se AHOJ napíše?;3
+Program: opakuj 5× (přidej 2 body). Začínáš na 0. Kolik máš bodů?;10
+Program: opakuj 3× (krok, krok). Kolik kroků robot udělá?;6
+Program: opakuj 2× (opakuj 3× (tleskni)). Kolik je tlesknutí?;6
+Když body > 10, vyhraješ. Máš 10 bodů. Co se stane?;nevyhraju;vyhraju;hra se smaže
+Když máš klíč A dveře jsou blízko, otevřeš. Klíč nemáš. Otevřeš?;ne;ano;jen v noci
+Dárek dostaneš v pátek NEBO v sobotu. Je sobota. Dostaneš ho?;ano;ne;až v pondělí
+Robot kouká na východ a otočí se vlevo. Kam kouká?;na sever;na jih;na západ
+Robot kouká na jih a otočí se dvakrát vpravo. Kam kouká?;na sever;na východ;na jih
+Robot jde 3 kroky vpřed a 2 zpět. Jak daleko je od začátku?;1 krok;5 kroků;3 kroky
+Které dvě číslice používá dvojková soustava?;0 a 1;1 a 2;2 a 3
+Kolik je dvojkově 10?;2;10;1
+Kolik je dvojkově 11?;3;11;2
+Co je Scratch?;programování z bloků;druh tiskárny;antivirus
+Co je Python (v počítačích)?;programovací jazyk;počítačová hra;kabel
+Jak často je dobré si od obrazovky odpočinout?;pravidelně;nikdy;jednou za rok
+Co uděláš před odpojením flash disku?;bezpečně ho odeberu;vypnu monitor;zatřesu s ním
+Co je záloha?;kopie pro jistotu;rychlejší internet;druh hry
+Co je hardware?;to, na co si sáhneš;programy;internet
+Co je software?;programy;kabely;monitor
+Co z toho je hardware?;klávesnice;prohlížeč;hra
+Co z toho je software?;kalkulačka ve Windows;myš;tiskárna
+Které pořadí dává smysl?;vstup, výpočet, výstup;výstup, vstup, tma;tisk, spánek, vstup
+Kde jsou všechny součástky propojené?;na základní desce;v monitoru;v myši
+Co dává počítači elektřinu ze zásuvky?;zdroj;procesor;reproduktor
+Co je rychlejší úložiště?;SSD;starý pevný disk;papír
+Má notebook baterii?;ano;ne;jen bílý
+Co je plocha ve Windows?;obrazovka s ikonami;spodek myši;stůl
+Co je ikona?;obrázek, co něco otevře;druh písma;chyba
+Co je hlavní panel ve Windows?;pruh s otevřenými okny;tlačítko na myši;zadní kryt
+Co otevře tlačítko Start?;nabídku programů;tiskárnu;víko
+Co udělá dvojklik na složku?;otevře ji;smaže ji;vytiskne ji
+Co ukáže pravé tlačítko myši?;nabídku možností;hodiny;heslo
+Co udělá křížek v rohu okna?;zavře okno;zvětší okno;uloží heslo
+Co udělá čárka v rohu okna?;schová okno na lištu;smaže okno;vypne počítač
+Která zkratka otevře Průzkumníka souborů?;Windows + E;Windows + L;Ctrl + P
+Která zkratka ukáže plochu?;Windows + D;Ctrl + D;Alt + D
+Která zkratka vyfotí část obrazovky?;Windows + Shift + S;Ctrl + S;Alt + F
+Co je přípona souboru?;konec názvu za tečkou;velikost;datum
+Který název souboru je nejlepší?;referat-jezek;asdfgh;novy (7)
+Proč třídit soubory do složek?;snáz je najdu;zabírají méně;jsou barevnější
+Smazal jsi soubor omylem. Kam se podíváš?;do Koše;do tiskárny;na internet
+Smíš mazat věci ve složce Windows?;ne, počítač by nemusel jít;ano;když je plná
+Program zamrzl. Co zkusíš nejdřív?;chvíli počkám;praštím do něj;odpojím ho ze zdi
+Co často pomůže, když počítač zlobí?;restart;otřesy;voda
+Jak se počítač správně vypíná?;přes nabídku Start;vytažením ze zásuvky;zaklopením kabelu
+Co dělá režim spánku?;šetří energii;smaže soubory;zrychlí hry
+Co je zástupce na ploše?;odkaz na program;celý program;náhradní počítač
+Smažeš zástupce hry. Je hra pryč?;ne, zmizel jen odkaz;ano;jen napůl
+Co nepatří k počítači na stůl?;otevřené pití;myš;sluchátka
+Jak programu řekneš, co má dělat?;přesnými příkazy;prosbou;pohledem
+Proč dělá počítač přesně to, co mu řekneš?;sám nerozumí smyslu;je líný;má dobrou náladu
+Z čeho se skládá všechno v počítači?;z nul a jedniček;z písmen;z obrázků
+Z čeho je složený obraz na monitoru?;z pixelů;z drátků;z nití
+Co je umělá inteligence?;program, co se učí z dat;člověk v počítači;rychlý kabel
+Co je operační systém?;řídí celý počítač;kreslí jen okna;hra pro doktory
+Který z nich je operační systém?;Android;YouTube;Minecraft
+Co je USB?;zásuvka pro zařízení;druh programu;webová stránka

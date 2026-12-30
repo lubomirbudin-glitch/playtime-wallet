@@ -1,0 +1,4 @@
+# Zdrojové soubory programu, jeden na řádek. Čte je instalátor i oba testy.
+Penezenka.cs
+Pruvodce.cs
+Vyuka.cs

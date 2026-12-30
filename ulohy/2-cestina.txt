@@ -1,0 +1,123 @@
+# název: Čeština
+# id: cestina
+# verze: 1
+# autor: Časová peněženka
+# věk: 8-10
+# licence: CC BY-SA 4.0
+# popis: Pravopis, slovní druhy, význam slov, věty a přísloví.
+# závěrečný úkol: Napiš krátký příběh aspoň o šesti větách. Pak v něm najdi tři podstatná jména a tři slovesa.
+Doplň celé slovo: m_š (loví ji kočka);myš
+Doplň celé slovo: m_dlo (na ruce);mýdlo
+Doplň celé slovo: b_dlet (v domě);bydlet
+Doplň celé slovo: b_lý (barva sněhu);bílý
+Doplň celé slovo: l_ška (zvíře z lesa);liška
+Doplň celé slovo: p_tel (na mouku);pytel
+Doplň celé slovo: s_r (na chleba);sýr
+Doplň celé slovo: s_la (má ji silák);síla
+Doplň celé slovo: v_soký (opak nízkého);vysoký
+Doplň celé slovo: v_dlička (k jídlu);vidlička
+Doplň celé slovo: jaz_k (máš ho v puse);jazyk
+Doplň celé slovo: ml_n (mele mouku);mlýn
+Doplň celé slovo: kob_la (samice koně);kobyla
+Co je sloveso?;běžet;běžec;rychlý
+Co je podstatné jméno?;škola;malovat;veselý
+Co je přídavné jméno?;zelený;tráva;růst
+Které slovo znamená opak slova „smutný“?;veselý;unavený;tichý
+Které slovo znamená skoro totéž co „děvče“?;holka;kluk;babička
+Kolik slabik má slovo „čokoláda“?;4
+Co je napsané správně?;chléb;chlép;chlépp
+Množné číslo od slova „kůň“ je;koně;kůně;kůňové
+Které slovo je v abecedě první?;auto;balon;dům
+Kolik slov má věta „Pes honí kočku“?;3
+Doplň celé slovo: p_cha (když se někdo vytahuje);pýcha
+Doplň celé slovo: jaz_kový (třeba koutek);jazykový
+Doplň celé slovo: naz_vat (dávat jméno);nazývat
+Doplň celé slovo: s_tý (už nemá hlad);sytý
+Doplň celé slovo: s_kora (malý ptáček);sýkora
+Doplň celé slovo: s_rup (sladký do vody);sirup
+Doplň celé slovo: s_lnice (jezdí po ní auta);silnice
+Doplň celé slovo: m_t (nádobí);mýt
+Doplň celé slovo: m_slet (hlavou);myslet
+Doplň celé slovo: om_l (chyba);omyl
+Doplň celé slovo: hm_z (mravenec a moucha);hmyz
+Doplň celé slovo: zam_kat (dveře klíčem);zamykat
+Doplň celé slovo: m_nuta (60 sekund);minuta
+Doplň celé slovo: b_k (samec krávy);býk
+Doplň celé slovo: ob_vák (pokoj s gaučem);obývák
+Doplň celé slovo: neb_t (opak slova být);nebýt
+Doplň celé slovo: náb_tek (stůl a skříň);nábytek
+Doplň celé slovo: b_lina (rostlina na čaj);bylina
+Doplň celé slovo: l_že (jezdí se na nich v zimě);lyže
+Doplň celé slovo: pol_kat (jídlo);polykat
+Doplň celé slovo: pl_n (hoří na sporáku);plyn
+Doplň celé slovo: l_st (padá ze stromu);list
+Doplň celé slovo: v_r (velká sova);výr
+Doplň celé slovo: zv_k (co děláme často);zvyk
+Doplň celé slovo: v_la (velký dům se zahradou);vila
+Doplň celé slovo: r_ba (plave ve vodě);ryba
+Doplň celé slovo: kor_to (pije z něj prase);koryto
+Doplň celé slovo: r_že (roste ve vodě, dává se k masu);rýže
+Doplň celé slovo: br_le (na oči);brýle
+Doplň celé slovo: c_bule (při krájení pláčeš);cibule
+Doplň celé slovo: c_rkus (stan a klauni);cirkus
+Které slovo je napsané správně?;město;mněsto;mjesto
+Které slovo je napsané správně?;měkký;mněkký;měký
+Které slovo je napsané správně?;zapomněl;zapoměl;zapomňel
+Které slovo je napsané správně?;věda;vjeda;vieda
+Které slovo je napsané správně?;objev;oběv;objef
+Které slovo je napsané správně?;úkol;ůkol;ukól
+Které slovo je napsané správně?;dům;dúm;důn
+Které slovo je napsané správně?;tužka;tuška;tuřka
+Které slovo je napsané správně?;zub;zup;zúb
+Které slovo je napsané správně?;lékař;lékár;lékarž
+Které slovo je napsané správně?;dědeček;děďeček;dedeček
+Co napíšeš s velkým písmenem?;Brno;Město;Škola
+Jak správně napíšeš jméno řeky?;Vltava;vltava;VLtava
+Které slovo znamená opak slova „nahoře“?;dole;vedle;uvnitř
+Které slovo znamená opak slova „začátek“?;konec;střed;start
+Které slovo znamená opak slova „odvážný“?;bojácný;statečný;silný
+Které slovo znamená opak slova „lehký“?;těžký;malý;měkký
+Které slovo znamená skoro totéž co „chalupa“?;chata;les;zahrada
+Které slovo znamená skoro totéž co „utíkat“?;běžet;ležet;stát
+Které slovo znamená skoro totéž co „statečný“?;odvážný;líný;hodný
+Které slovo znamená skoro totéž co „hezký“?;pěkný;ošklivý;velký
+Které slovo je nadřazené slovům pes, kočka, kráva?;zvíře;kočka;srst
+Které slovo je nadřazené slovům růže, tulipán, kopretina?;květina;strom;zahrada
+Které slovo patří mezi ovoce?;hruška;mrkev;brambora
+Co je sloveso?;zpívat;zpěvák;písnička
+Co je sloveso?;číst;čtenář;knížka
+Co je podstatné jméno?;radost;radovat se;radostný
+Co je podstatné jméno?;kamarád;běhat;chytrý
+Co je přídavné jméno?;chytrý;chytat;chytrost
+Co je číslovka?;pět;pětka z testu;počítat
+Co je předložka?;pod;já;a
+Co je spojka?;a;na;my
+Co je zájmeno?;oni;okno;o
+Kolik slabik má slovo „kolo“?;2
+Kolik slabik má slovo „televize“?;4
+Kolik slabik má slovo „pes“?;1
+Kolik slabik má slovo „automobil“?;4
+Kolik slov má věta „Malý kluk hraje na kytaru“?;5
+Kolik hlásek má slovo „strom“?;5
+Které slovo je v abecedě první?;cibule;dort;chléb
+Které slovo je v abecedě poslední?;zebra;vlk;tygr
+Které písmeno je v abecedě hned za H?;Ch;I;G
+Co dáš na konec otázky?;otazník;tečku;čárku
+Která věta je tázací?;Kde máš tašku;Podej mi tašku;Tašku mám doma
+Která věta je rozkazovací?;Zavři dveře;Dveře jsou zavřené;Kdo zavřel dveře
+Množné číslo od slova „dítě“ je;děti;dítěta;dětě
+Množné číslo od slova „oko“ (na tváři) je;oči;oka;očka
+Jednotné číslo od slova „lidé“ je;člověk;lid;lidi
+Jaký rod má slovo „kniha“?;ženský;mužský;střední
+Jaký rod má slovo „město“?;střední;mužský;ženský
+Jaký rod má slovo „stůl“?;mužský;ženský;střední
+Slovo „běžel“ je v čase;minulém;přítomném;budoucím
+Slovo „budu psát“ je v čase;budoucím;minulém;přítomném
+Co je rým ke slovu „myška“?;šiška;kočka;sýr
+Co znamená „mít máslo na hlavě“?;mít na něčem vinu;mít mastné vlasy;mít hlad
+Co znamená „dělat z komára velblouda“?;přehánět;kreslit zvířata;být líný
+Dokonči přísloví: Bez práce nejsou;koláče;peníze;hračky
+Dokonči přísloví: Kdo jinému jámu kopá,;sám do ní padá;bude unavený;najde poklad
+Dokonči přísloví: Ranní ptáče;dál doskáče;brzy usne;hlasitě zpívá
+Jak začíná hodně pohádek?;Bylo nebylo;Konec dobrý;S pozdravem
+Kdo píše knihy?;spisovatel;knihovník;čtenář

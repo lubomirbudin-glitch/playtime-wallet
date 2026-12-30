@@ -1,0 +1,89 @@
+# název: Kritické myšlení
+# id: kriticke-mysleni
+# verze: 1
+# autor: Časová peněženka
+# věk: 8-10
+# licence: CC BY-SA 4.0
+# popis: Názor a fakt, zdroje, reklama a ověřování informací.
+# závěrečný úkol: Najdi reklamu nebo titulek a napiš, co je v něm fakt, co názor a jak by sis to ověřil/a.
+Co je kritické myšlení?;ptát se, jestli to sedí;všechno kritizovat;věřit každému
+Co je první otázka u divné zprávy?;Kdo to říká?;Kolik má lajků?;Je hezká?
+Co je fakt?;dá se ověřit;něčí pocit;hezký příběh
+Co je názor?;co si někdo myslí;co je dokázané;číslo z měření
+Co je fakt?;Praha leží v Česku;Praha je nejhezčí;Praha je nuda
+Co je fakt?;Led je zmrzlá voda;Zima je otravná;Léto je lepší
+Co je názor?;Zmrzlina je nejlepší;Kráva dává mléko;Týden má 7 dní
+Co je názor?;Fotbal je nudný;Fotbal má dva poločasy;Míč je kulatý
+Co je lež?;vědomě řečená nepravda;omyl;vtip
+Co je omyl?;nechtěná chyba;schválnost;podvod
+Co je zdroj?;odkud informace je;její délka;její barva
+Který zdroj o nemoci je nejlepší?;lékař;youtuber;spoluhráč
+Který zdroj o počasí je nejlepší?;meteorologové;kamarád z chatu;reklama
+Který zdroj o pravidlech školy je nejlepší?;učitel;cizí web;spolužák z jiné školy
+Kde ověříš, jak žijí tučňáci?;v encyklopedii;v pohádce;v reklamě
+Kolik zdrojů je lepší porovnat?;víc různých;jeden;žádný
+Tři weby opsaly totéž od jednoho. Kolik je to zdrojů?;vlastně jeden;tři;žádný
+Zpráva nemá autora ani datum. Co to znamená?;mám být opatrný;je pravdivá;je tajná
+Proč se dívat na datum zprávy?;může být stará;kvůli narozeninám;není to nutné
+Co je dezinformace?;lež šířená schválně;stará kniha;dlouhá zpráva
+Co je hoax?;poplašná falešná zpráva;druh hry;počítač
+Zpráva píše „pošli to všem, než to smažou!“ Co uděláš?;nejdřív ji ověřím;hned ji pošlu;vytisknu ji
+Proč falešné zprávy často děsí?;strach se rychle šíří;jsou pravdivé;chtějí pomoct
+Zpráva tě hodně naštvala. Co nejdřív?;zastavím se a ověřím;hned ji sdílím;napíšu nadávku
+Zpráva má milion lajků. Je pravdivá?;nemusí být;určitě ano;určitě ne
+Všichni ve třídě to říkají. Je to pravda?;nemusí být;ano, vždycky;ne, nikdy
+Říká to slavný zpěvák. Je to pravda?;musím to ověřit;ano, je slavný;ne, zpívá
+Co je clickbait?;titulek, co tě láká kliknout;rychlá myš;druh viru
+Který titulek je clickbait?;Neuvěříš, co ta kočka udělala!;V Brně bude pršet;Škola začíná v pondělí
+Stačí přečíst jen titulek?;ne, musím celý článek;ano;když je dlouhý
+Může být fotka na internetu upravená?;ano;ne;jen černobílá
+Pravá fotka se špatným popiskem. Může klamat?;ano;ne;jen v novinách
+Jak zjistíš, odkud fotka je?;vyhledám ji obrázkem;zvětším ji;otočím ji
+Umí počítač vyrobit video, které se nestalo?;ano;ne;jen ve filmu
+Jak se říká falešnému videu s cizím obličejem?;deepfake;selfie;screenshot
+Volá „máma“ z cizího čísla a chce peníze. Co uděláš?;zavolám na její číslo;pošlu peníze;řeknu PIN
+Co umělá inteligence někdy dělá?;vymyslí si nepravdu;nikdy se nesplete;spí
+Jak ověříš odpověď umělé inteligence?;najdu to i jinde;zeptám se jí hlasitěji;nijak
+AI ti napsala referát. Co je správné?;zkontrolovat a přiznat to;odevzdat jako svůj;nečíst ho
+Kdo platí reklamu, ten chce;něco prodat;říct celou pravdu;pomoct zdarma
+„9 z 10 dětí chce tuhle hračku.“ Na co se zeptáš?;Kterých dětí se ptali?;Jakou má barvu?;Kde ji koupím?
+Obrázek jídla v reklamě vypadá líp než doopravdy. Proč?;je upravený;je kouzelný;je čerstvější
+Recenze hry jsou všechny stejné. Co tě napadne?;můžou být falešné;hra je skvělá;je to náhoda
+Prodejce říká, že jeho hra je nejlepší. Proč být opatrný?;chce ji prodat;nezná hru;nemá hlas
+Kohout zakokrhá a vyjde slunce. Způsobil to kohout?;ne;ano;jen v létě
+V létě se jí víc zmrzliny a víc se plave. Proč?;protože je teplo;zmrzlina učí plavat;plavání chladí mráz
+Měl jsem modré tričko a vyhráli jsme. Pomohlo tričko?;ne, asi náhoda;ano;určitě
+Viděl jsi tři bílé labutě. Jsou všechny bílé?;to nevím jistě;ano;ne, jsou modré
+Jeden pes tě kousl. Koušou všichni psi?;ne;ano;jen malí
+Co je předsudek?;názor bez poznání;ověřený fakt;druh věty
+Co je důkaz?;co tvrzení potvrzuje;hlasitý hlas;dlouhá věta
+Kdo má důkaz dodat?;kdo něco tvrdí;kdo pochybuje;nikdo
+Kdo má pravdu v hádce?;kdo má lepší důkazy;kdo víc křičí;kdo je větší
+Kamarád tvrdí, že viděl draka. Co se zeptáš?;Jak to víš?;Kolik stál?;Nic, věřím mu
+Jak vědci zkoušejí nápad?;pokusem;hlasováním;hodem mincí
+Proč se pokus opakuje?;aby to nebyla náhoda;z nudy;kvůli známce
+Která rostlina roste líp ve světle? Jak to zjistíš?;dám jednu do tmy;zeptám se kytky;hodím kostkou
+Při pokusu změníš najednou kolik věcí?;jednu;všechny;žádnou
+Co je dobré říct, když něco nevíš?;Nevím, zjistím to;Vím to určitě;Je to hloupost
+Zjistil jsi, že ses spletl. Co je chytré?;změnit názor;trvat na svém;zlobit se
+Je v pořádku změnit názor?;ano, podle důkazů;ne, nikdy;jen v pondělí
+Co je dobrá otázka?;Proč si to myslíš?;Jsi hloupý?;A co jako?
+Nesouhlasíš s kamarádem. Co řekneš?;Vidím to jinak, protože…;Jsi hloupý;Mlč
+Posloucháš jen lidi, co s tebou souhlasí. Co hrozí?;neuvidím vlastní chybu;nic;budu chytřejší
+Proč ti web ukazuje pořád podobná videa?;podle toho, co sleduješ;jiná nejsou;náhodou
+Dva weby píšou opak. Co uděláš?;hledám další zdroje;vyberu hezčí;věřím prvnímu
+Web o zdraví prodává „zázračný“ prášek. Co si myslíš?;chce vydělat;je to lékař;určitě pomůže
+Slovo „zázračný“ v reklamě znamená, že mám být;opatrný;nadšený;rychlý
+Graf nemá popisky ani čísla. Co s ním?;nejde mu věřit;je přesný;je krásný
+„Cena klesla o polovinu!“ Co chceš vědět?;Kolik stála předtím?;Jakou má barvu?;Kdo to balil?
+Kdo by to mohl vědět nejlíp: jak opravit kolo?;cykloservis;pekař;zubař
+Pověst je příběh, který;má pravdu i výmysl;je celý pravdivý;je návod
+Je komiks dobrý zdroj o skutečných planetách?;ne, je to příběh;ano;když je barevný
+Co je vtipná falešná zpráva pro zábavu?;satira;zákon;předpověď
+Sdílel jsi nepravdu omylem. Co uděláš?;smažu a napíšu opravu;nechám to být;sdílím znovu
+Proč neposílat dál neověřenou zprávu?;můžu někomu ublížit;je dlouhá;stojí peníze
+Kamarád ti pošle drb o spolužákovi. Co uděláš?;nepošlu ho dál;pošlu ho všem;přidám něco
+Jaký postup je správný?;zastav se, ověř, sdílej;sdílej, pak ověř;sdílej a zapomeň
+Někdo na tebe spěchá s rozhodnutím. Co je chytré?;vzít si čas;hned souhlasit;zavřít oči
+Nabídka zní až moc dobře. Co to asi je?;podvod;štěstí;dárek
+Čím víc někdo něco opakuje, tím je to;pořád stejně pravdivé;pravdivější;lepší

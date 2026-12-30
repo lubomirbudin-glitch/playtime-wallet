@@ -1,0 +1,288 @@
+# Co říká průvodce. Formát a situace popisuje docs/PRUVODCE-navrh.md, oddíl „Soubor s texty“.
+# Situace pod čarou „NAVÍC“ v tabulce návrhu zatím nejsou.
+
+[prihlaseni.poprve]
+8-9: Ahoj! Jsem tvůj průvodce a budu bydlet tady na ploše. Když si nebudeš vědět rady, klikni na mě.
+10-11: Ahoj, jsem tvůj průvodce. Když budeš chtít s něčím poradit, klikni na mě.
+
+[prihlaseni.den]
+8-9: Ahoj! Dneska je nový den a já mám radost, že jsi tady.
+8-9: Ahoj! Tak co dneska podnikneme?
+10-11: Ahoj! Co máš dneska v plánu?
+10-11: Zdravím! Jsem tu, kdyby bylo potřeba.
+
+[prihlaseni.znovu]
+*: Ahoj znovu! Můžeš pokračovat, kde to minule skončilo.
+*: Vítej zpátky!
+
+[vcera.ucil]
+*: Včera přibyly minuty za učení. Pěkná práce!
+*: Včera se povedla aspoň jedna lekce. To se počítá!
+
+[vcera.nic]
+*: Včera žádná lekce nebyla. Nic se neděje, dneska je nový den.
+
+[minuty.dost]
+*: Na zábavu máš {minuty}.
+*: V peněžence máš {minuty}.
+
+[minuty.malo]
+*: Na zábavu máš už jen {minuty}.
+*: Zbývá málo, máš {minuty}. Za lekci můžou přibýt další.
+
+[minuty.nula]
+*: Minuty na zábavu teď nemáš. Kreslit, psát a učit se jde pořád.
+*: Peněženka je prázdná. Minuty přibudou za lekci, nebo zase zítra.
+
+[vecerka.prihlaseni]
+*: Už je večerka. Hry a videa zase půjdou ráno.
+
+[vecerka.zacala]
+*: Začala večerka. Hry a videa počkají do rána a minuty ti nezmizí.
+
+[co.muzes]
+8-9: Můžeš si hrát, kreslit, něco vymyslet, nebo se učit a vydělat minuty. Vybíráš ty.
+10-11: Můžeš tvořit, něco zjistit, zahrát si, nebo vydělat minuty lekcí. Rozhodnutí je na tobě.
+
+[jak.funguje]
+8-9: Vpravo dole je tvoje peněženka na minuty. Hry a videa minuty ubírají, učení je přidává. Když minuty dojdou, hra počká na liště.
+10-11: Peněženka vpravo dole počítá minuty. Zábava je ubírá, učení přidává. Některé věci jsou zdarma, třeba kreslení a psaní.
+
+[rozlouceni.dorohu]
+*: Teď se zmenším do rohu a budu potichu. Klikni na mě, když budeš něco potřebovat.
+*: Jdu do rohu, ať nepřekážím. Kliknutím mě zavoláš.
+
+[slozka.plocha]
+*: Tohle je plocha. Ikony jsou jako dveře a dvojklik je otevře. Co chceš otevřít?
+
+[slozka.dokumenty]
+*: Dokumenty jsou na texty a práci do školy. Co ukládáš sem, snadno zase najdeš. Hledáš něco?
+
+[slozka.obrazky]
+*: Tady bydlí obrázky a fotky. Hodí se sem i to, co nakreslíš. Co tu chceš udělat?
+
+[slozka.stazene]
+*: Sem se ukládá, co stáhneš z internetu. Neznámý soubor radši neotvírej bez rodičů. Hledáš tu něco?
+
+[slozka.kos]
+*: V Koši čekají smazané soubory. Smazané omylem? Klikni na soubor pravým tlačítkem a dej Obnovit.
+
+[slozka.jina]
+*: Složka je jako šuplík na soubory. Tuhle ještě neznám. Co v ní hledáš?
+
+[program.malovani]
+*: V Malování se kreslí. Vybereš štětec a barvu, krok zpátky udělá Ctrl a Z. Co nakreslíš?
+
+[program.kalkulacka]
+*: Kalkulačka počítá za tebe. Zkus výsledek nejdřív odhadnout, je to dobrá hra. Co počítáš?
+
+[program.poznamky]
+*: Tady se píše obyčejný text, třeba seznam nebo příběh. Práci ulož přes Ctrl a S. Co napíšeš?
+
+[program.word]
+*: Word je na psaní s nadpisy a obrázky. Hodí se na referát nebo dopis. Co budeš psát?
+
+[program.prohlizec]
+*: Prohlížeč otevírá stránky na internetu. Nahoru napiš pár slov o tom, co hledáš. Co chceš zjistit?
+
+[program.gcompris]
+*: V GCompris jsou malé hry na počítání, písmena a logiku. Minuty tu přibývají. Co chceš zkusit?
+
+[program.scratch]
+*: Ve Scratchi skládáš z barevných bloků vlastní hry a příběhy. Minuty tu přibývají. Co vymyslíš?
+
+[program.steam]
+*: Ve Steamu jsou hry. Prohlížení je zdarma, spuštěná hra minuty ubírá. Co tu chceš najít?
+
+[program.jiny]
+*: Tenhle program ještě nemám prozkoumaný. K čemu ho chceš použít?
+
+[neznamy.program]
+*: Program {nazev} neznám, proto stojí minuty. Jestli je na učení, rodič ho může povolit. | Tenhle program neznám, proto stojí minuty. Jestli je na učení, rodič ho může povolit.
+
+[neznamy.web]
+*: Stránku {nazev} neznám, proto stojí minuty. Jestli je do školy, rodič ji může povolit. | Tuhle stránku neznám, proto stojí minuty. Jestli je do školy, rodič ji může povolit.
+
+[ztraceny]
+*: Hledáš něco? Klikni na mě a zkusíme to najít spolu.
+*: Nejde něco najít? Můžu poradit, stačí na mě kliknout.
+
+[lekce.nabidka]
+*: Vyber si, co tě zajímá. Chyba nevadí, vždycky ukážu správnou odpověď.
+*: Každé téma je jiné. Které tě dneska láká?
+
+[lekce.hotova]
+*: Lekce {lekce} je hotová a přibylo {vydelek}. Paráda! | Lekce je hotová a přibyly ti minuty. Paráda!
+*: Povedlo se! Přibylo {vydelek}. | Povedlo se! Přibyly ti minuty.
+
+[lekce.nestacila]
+*: Tentokrát to na minuty nestačilo. Správné odpovědi už ale znáš a můžeš to zkusit znovu.
+*: Těsně vedle! Co bylo dneska těžké, půjde příště líp.
+
+[dosly.hra]
+*: Došly minuty, a tak hra čeká na liště. Nic se v ní neztratilo.
+
+[dosly.web]
+*: Došly minuty, a tak se stránka zavřela. Můžeš se k ní vrátit, až zase nějaké budou.
+
+[dosly.video]
+*: Došly minuty, a tak se video zavřelo. Příště ho můžeš pustit znovu.
+
+[dosly.vedle]
+*: Došly minuty, a tak zmizela i zábava vedle. To, co děláš, zůstalo otevřené.
+
+[pauza.rodic]
+*: Rodič zapnul pauzu. Minuty se teď nepočítají.
+
+[hlidac.neodpovida]
+*: Peněženka se teď nemůže spojit s hlídačem, proto hry a videa čekají. Když to nepřejde, řekni to rodičům.
+
+[povyrostl]
+*: Všimni si, dneska vypadám jinak. Rosteme spolu, ale pořád jsem to já.
+
+[zastav.heslo]
+*: Zastav se. Heslo patří jen tobě a rodičům. Nikam ho nepiš a zavolej rodiče.
+
+[zastav.placeni]
+*: Zastav se. Tady se platí opravdovými penězi. Nic nepotvrzuj a zavolej rodiče.
+
+[zastav.instalace]
+*: Zastav se. Nový program by měl nejdřív vidět rodič. Na nic neklikej a zavolej ho.
+
+[zastav.cizi]
+*: Zastav se. Nevíme, kdo ti píše. Neodpovídej a ukaž to rodičům. Nic špatného se nestalo tvojí vinou.
+
+[ai.nejde]
+*: Teď se nemůžu připojit k internetu. S volnou otázkou poradím později.
+
+[ai.strop]
+*: Na dnešek mám otázky vyčerpané. Zítra zase poradím. S něčím důležitým běž za rodiči.
+
+# ---------------- NAVÍC ----------------
+
+[dosly.znovu]
+*: Hra se bez minut neotevře ani napodesáté. Minuty přibudou za lekci, nebo zase zítra.
+
+[mazani.hodne]
+*: Počkej chvilku, mažeš hodně souborů najednou. Víš jistě, že je nikdo nepotřebuje? Omyl vrátí Ctrl a Z.
+
+[zastav.podvod]
+*: Zastav se. Tohle vypadá jako podvod. Nic nevyplňuj, na nic neklikej a zavolej rodiče.
+
+[zastav.strach]
+*: Vyděsilo tě něco? Zavři to a běž za rodiči. Můžeš jim říct všechno.
+
+[slozka.windows]
+*: Tahle složka patří Windows. Dívat se můžeš, ale nic v ní neměň a nemaž.
+
+[slozka.programy]
+*: Tady bydlí nainstalované programy. Kdyby odsud něco zmizelo, přestaly by fungovat. Hledáš něco?
+
+[slozka.hudba]
+*: Tady jsou písničky a zvuky uložené v počítači. Co chceš pustit?
+
+[slozka.videa]
+*: Tady jsou videa uložená v počítači. Hledáš nějaké?
+
+[slozka.pocitac]
+*: Tady vidíš celý počítač. Disky jsou skříně a složky jsou v nich šuplíky. Co hledáš?
+
+[program.excel]
+*: Excel je tabulka, která umí počítat. Dá se v ní hlídat třeba kapesné. Co chceš spočítat?
+
+[program.powerpoint]
+*: PowerPoint dělá prezentace. Nejlíp funguje velký obrázek a málo slov. O čem bude ta tvoje?
+
+[program.fotky]
+*: Tady se prohlížejí a ořezávají fotky. Co s nimi chceš udělat?
+
+[program.vystrizky]
+*: Tohle vyfotí kus obrazovky. Hodí se, když chceš někomu ukázat, co vidíš.
+
+[program.kamera]
+*: Tohle zapne kameru. Svoje fotky neposílej nikomu, koho neznáš.
+
+[program.obchod]
+*: Tady se instalují programy. Každý nový ukaž nejdřív rodičům. Co hledáš?
+
+[program.teams]
+*: Teams je na zprávy a hodiny na dálku. Platí v něm stejná slušnost jako naživo.
+
+[program.nastaveni]
+*: Tady se mění, jak se počítač chová. Prohlížet můžeš všechno. Když něco neznáš, nech to být.
+
+[program.minecraft]
+*: Minecraft ubírá minuty pomaleji než jiné hry, protože se v něm staví a vymýšlí. Co postavíš?
+
+[program.roblox]
+*: V Robloxu jsou hry od různých lidí a ubírají minuty. Cizím hráčům neříkej jméno ani adresu.
+
+[web.vyhledavac]
+*: Vyhledávač hledá podle slov. První výsledek bývá někdy reklama, tak se podívej i na další. Co hledáš?
+
+[web.wikipedie]
+*: Wikipedie je encyklopedie, kterou píšou lidé. Důležitou věc si ověř ještě jinde. Co tě zajímá?
+
+[web.mapy]
+*: Na mapách najdeš skoro každé místo. Zkus třeba svoji ulici. Kam se chceš podívat?
+
+[web.prekladac]
+*: Překladač občas udělá chybu. Vždycky si přečti, jestli výsledek dává smysl. Co překládáš?
+
+[web.email]
+*: E-mail je elektronický dopis. Přílohy od neznámých lidí neotvírej. Komu chceš psát?
+
+[web.skola]
+*: Tohle je školní stránka. Bývají tu známky, úkoly a rozvrh. Co potřebuješ zjistit?
+
+[web.uceni]
+*: Tahle stránka je na učení a minuty tu přibývají. Co chceš procvičit?
+
+[web.lichess]
+*: Tady jsou šachy. Výuka a úlohy minuty přidávají, obyčejná hra je zdarma. Co zkusíš?
+
+[web.scratch]
+*: Na webu Scratche jsou hry jiných dětí a ubírají minuty. Vlastní tvoření přidává minuty ve Scratchi na počítači.
+
+[web.youtube]
+*: YouTube ubírá minuty rychleji než hry. Co chceš vidět?
+
+[web.kratkavidea]
+*: Krátká videa ubírají minuty nejrychleji ze všeho. Ať tě to nepřekvapí.
+
+# Krátká výuka na kliknutí, říká se popořadě.
+[jak.heslo.1]
+*: Dobré heslo je hlavně dlouhé. Pomůžou čtyři slova, která k sobě nepatří.
+
+[jak.heslo.2]
+*: Jméno, mazlíček nebo datum narození do hesla nepatří. To se dá uhodnout.
+
+[jak.heslo.3]
+*: Každý důležitý účet má mít jiné heslo. Když jedno unikne, ostatní zůstanou v bezpečí.
+
+[jak.heslo.4]
+*: Heslo neříkej kamarádům. Rodiče ti ho pomůžou bezpečně uložit.
+
+[jak.email.1]
+*: První e-mail se zakládá s rodiči. Do adresy nepatří celé jméno, rok narození ani škola.
+
+[jak.email.2]
+*: Do políčka Komu patří adresa. Do předmětu patří pár slov o tom, co píšeš.
+
+[jak.email.3]
+*: Začni pozdravem, napiš, co potřebuješ, a podepiš se.
+
+[jak.email.4]
+*: Před odesláním zkontroluj adresu. Poslaný e-mail už většinou nejde vzít zpátky.
+
+[jak.overeni.1]
+*: Čteš něco divného? Zeptej se, kdo to říká a jak to ví.
+
+[jak.overeni.2]
+*: Podívej se na datum. Stará zpráva se někdy tváří jako nová.
+
+[jak.overeni.3]
+*: Hledej to ještě jinde. Když to píše jen jeden web, je potřeba opatrnost.
+
+[jak.overeni.4]
+*: Dokud to není jisté, neposílej to dál. Říct nevím je v pořádku.

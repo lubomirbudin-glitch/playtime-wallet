@@ -1,0 +1,115 @@
+# název: Angličtina
+# id: anglictina
+# verze: 1
+# autor: Časová peněženka
+# věk: 8-10
+# licence: CC BY-SA 4.0
+# popis: Základní slovíčka a jednoduché věty.
+# závěrečný úkol: Napiš anglicky aspoň pět vět o vymyšlené postavě: jak vypadá, co má ráda a co umí.
+Napiš anglicky: pes;dog
+Napiš anglicky: kočka;cat
+Napiš anglicky: dům;house
+Napiš anglicky: škola;school
+Napiš anglicky: červená;red
+Napiš anglicky: modrá;blue
+Napiš anglicky: jablko;apple
+Napiš anglicky: voda;water
+Napiš anglicky: kniha;book
+Napiš anglicky: strom;tree
+Napiš anglicky: sedm;seven
+Napiš anglicky: dvanáct;twelve
+Co znamená „Monday“?;pondělí;neděle;měsíc
+Co znamená „brother“?;bratr;babička;sestra
+Co znamená „I am hungry“?;Mám hlad;Mám žízeň;Jsem unavený
+Co znamená „How are you?“;Jak se máš?;Kde jsi?;Kolik ti je?
+Co znamená „chicken“?;kuře;kuchyň;kachna
+Co znamená „kitchen“?;kuchyň;kuře;koťátko
+Doplň: She ___ my sister.;is;am;are
+Doplň: I ___ a boy.;am;is;are
+Doplň: They ___ happy.;are;is;am
+Které zvíře umí létat?;bird;fish;horse
+Co je opak slova „big“?;small;tall;old
+Co je opak slova „hot“?;cold;warm;dry
+Napiš anglicky: ryba;fish
+Napiš anglicky: pták;bird
+Napiš anglicky: kůň;horse
+Napiš anglicky: kráva;cow
+Napiš anglicky: zelená;green
+Napiš anglicky: žlutá;yellow
+Napiš anglicky: černá;black
+Napiš anglicky: bílá;white
+Napiš anglicky: tři;three
+Napiš anglicky: osm;eight
+Napiš anglicky: jedenáct;eleven
+Napiš anglicky: dvacet;twenty
+Napiš anglicky: máma;mum|mom|mother
+Napiš anglicky: táta;dad|father
+Napiš anglicky: kamarád;friend
+Napiš anglicky: mléko;milk
+Napiš anglicky: chléb;bread
+Napiš anglicky: vejce;egg
+Napiš anglicky: míč;ball
+Napiš anglicky: auto;car
+Napiš anglicky: kolo (na ježdění);bike|bicycle
+Napiš anglicky: vlak;train
+Napiš anglicky: stůl;table|desk
+Napiš anglicky: židle;chair
+Napiš anglicky: okno;window
+Napiš anglicky: dveře;door
+Napiš anglicky: ruka (dlaň s prsty);hand
+Napiš anglicky: hlava;head
+Napiš anglicky: slunce;sun
+Napiš anglicky: hvězda;star
+Napiš anglicky: hra;game
+Napiš anglicky: déšť;rain
+Napiš anglicky: děkuji;thank you|thanks
+Napiš anglicky: prosím (když o něco žádáš);please
+Co znamená „Friday“?;pátek;středa;sobota
+Co znamená „Sunday“?;neděle;sobota;pondělí
+Co znamená „Wednesday“?;středa;čtvrtek;úterý
+Který den je po Monday?;Tuesday;Thursday;Sunday
+Který měsíc je první v roce?;January;June;July
+Co znamená „summer“?;léto;zima;jaro
+Co znamená „winter“?;zima;podzim;léto
+Co znamená „sister“?;sestra;bratr;teta
+Co znamená „grandfather“?;dědeček;otec;strýc
+Co znamená „teacher“?;učitel;žák;herec
+Co znamená „pencil“?;tužka;guma;pero
+Co znamená „shoes“?;boty;ponožky;kalhoty
+Co znamená „trousers“?;kalhoty;tričko;boty
+Co znamená „butterfly“?;motýl;máslo;moucha
+Co znamená „mouse“?;myš;ústa;měsíc
+Co znamená „rabbit“?;králík;krysa;liška
+Co znamená „strawberry“?;jahoda;malina;borůvka
+Co znamená „potato“?;brambora;rajče;paprika
+Co znamená „breakfast“?;snídaně;oběd;večeře
+Co znamená „I am tired“?;Jsem unavený;Mám hlad;Jsem smutný
+Co znamená „I am thirsty“?;Mám žízeň;Mám hlad;Je mi třicet
+Co znamená „It is raining“?;Prší;Sněží;Svítí slunce
+Co znamená „What is your name?“;Jak se jmenuješ?;Kolik ti je?;Kde bydlíš?
+Co znamená „How old are you?“;Kolik ti je?;Jak se máš?;Kdo jsi?
+Co znamená „Where do you live?“;Kde bydlíš?;Co děláš?;Kam jdeš?
+Co znamená „Open the window“?;Otevři okno;Zavři okno;Umyj okno
+Co odpovíš na „How are you?“;I am fine;I am nine;It is a dog
+Co odpovíš na „How old are you?“;I am nine;I am fine;My name is Tom
+Doplň: He ___ a dog. (má psa);has;have;is
+Doplň: I ___ two cats. (mám);have;has;am
+Doplň: We ___ friends.;are;is;am
+Doplň: This ___ my book.;is;are;am
+Doplň: She can ___.;swim;swims;swimming
+Doplň: I like ___. (jablka);apples;an apples;apple
+Doplň: The cat is ___ the box. (v krabici);in;on;under
+Doplň: The ball is ___ the table. (pod stolem);under;on;in
+Doplň: The book is ___ the desk. (na stole);on;in;under
+Množné číslo od slova „dog“ je;dogs;doges;dog
+Množné číslo od slova „child“ je;children;childs;childes
+Množné číslo od slova „mouse“ (zvíře) je;mice;mouses;mouse
+Co je opak slova „happy“?;sad;funny;nice
+Co je opak slova „fast“?;slow;quick;big
+Co je opak slova „day“?;night;light;week
+Co je opak slova „open“?;closed;under;new
+Které slovo je barva?;purple;people;pepper
+Které slovo je část těla?;nose;note;rose
+Které slovo je jídlo?;cheese;chair;chess
+Které slovo sem nepatří?;banana;chair;table;sofa
+Kolik je „five plus six“?;eleven;twelve;ten

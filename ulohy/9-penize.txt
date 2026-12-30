@@ -1,0 +1,113 @@
+# název: Peníze
+# id: penize
+# verze: 1
+# autor: Časová peněženka
+# věk: 8-10
+# licence: CC BY-SA 4.0
+# popis: Placení, šetření, rozpočet a poctivost.
+# závěrečný úkol: Naplánuj oslavu za 500 Kč. Napiš, co koupíš, kolik to stojí a kolik ti zbude.
+Jaké peníze se používají v Česku?;koruny;eura;dolary
+Jakými penězi zaplatíš na Slovensku?;eury;korunami;dolary
+Jakými penězi zaplatíš v Polsku?;zlotými;eury;librami
+Jakými penězi zaplatíš v USA?;dolary;eury;jeny
+Jakými penězi zaplatíš v Anglii?;librami;eury;korunami
+Jakými penězi zaplatíš v Japonsku?;jeny;dolary;zlotými
+Jakými penězi zaplatíš v Německu?;eury;markami;dolary
+Která česká mince má nejvyšší hodnotu?;50 Kč;20 Kč;10 Kč
+Která česká mince má nejnižší hodnotu?;1 Kč;2 Kč;5 Kč
+Která česká bankovka má nejvyšší hodnotu?;5000 Kč;2000 Kč;1000 Kč
+Která česká bankovka má nejnižší hodnotu?;100 Kč;200 Kč;500 Kč
+Kdo je na stokoruně?;Karel IV.;T. G. Masaryk;Jan Hus
+Kdo je na dvoustovce?;Komenský;Karel IV.;Palacký
+Kdo je na pětistovce?;Božena Němcová;Ema Destinnová;Libuše
+Kdo je na tisícovce?;František Palacký;Karel Čapek;Jan Žižka
+Kdo je na pětitisícovce?;T. G. Masaryk;Václav Havel;Karel IV.
+Kdo vydává české peníze?;Česká národní banka;obchod;škola
+Smí si někdo peníze vytisknout doma?;ne, je to trestné;ano;jen o Vánocích
+Kolik centů má jedno euro?;100
+Kolik desetikorun je sto korun?;10
+Kolik dvacetikorun je sto korun?;5
+Kolik stokorun je tisíc korun?;10
+Máš 50 Kč, 20 Kč a 5 Kč. Kolik Kč máš?;75
+Máš dvě padesátikoruny a tři desetikoruny. Kolik Kč máš?;130
+Kniha stojí 180 Kč, platíš 200 Kč. Kolik Kč ti vrátí?;20
+Svačina stojí 64 Kč, platíš 100 Kč. Kolik Kč ti vrátí?;36
+Hračka stojí 320 Kč, platíš 500 Kč. Kolik Kč ti vrátí?;180
+Rohlík stojí 3 Kč. Kolik Kč stojí 8 rohlíků?;24
+Džus stojí 25 Kč. Kolik Kč stojí 4 džusy?;100
+3 stejné koláče stojí 60 Kč. Kolik Kč stojí jeden?;20
+Máš 150 Kč. Koupíš si míč za 90 Kč. Kolik Kč ti zbude?;60
+Kapesné je 50 Kč týdně. Kolik Kč dostaneš za 4 týdny?;200
+Dostáváš 100 Kč týdně a 40 Kč utratíš. Kolik Kč ušetříš za týden?;60
+Ušetříš 60 Kč týdně. Kolik Kč máš za 5 týdnů?;300
+Ušetříš 50 Kč týdně. Za kolik týdnů máš 400 Kč?;8
+Hra stojí 600 Kč a máš polovinu. Kolik Kč ti chybí?;300
+Tričko za 200 Kč je o 50 Kč levnější. Kolik Kč stojí teď?;150
+Boty za 1000 Kč mají slevu polovinu. Kolik Kč stojí?;500
+Lístek stojí 80 Kč. Kolik Kč zaplatí 3 kamarádi dohromady?;240
+Dva kamarádi se dělí o účet 90 Kč na půl. Kolik Kč platí jeden?;45
+Tři kamarádi se složí po 40 Kč. Kolik Kč mají?;120
+Prodáš 6 limonád po 10 Kč. Kolik Kč dostaneš?;60
+Limonády prodáš za 100 Kč, citrony stály 40 Kč. Kolik Kč vyděláš?;60
+1 euro je třeba 25 Kč. Kolik Kč jsou 4 eura?;100
+Co vyjde na kus nejlevněji?;2 kusy za 30 Kč;1 kus za 20 Kč;1 kus za 25 Kč
+Jogurt po 12 Kč, nebo 4 jogurty za 40 Kč. Co vyjde na kus levněji?;4 za 40 Kč;1 za 12 Kč;je to stejné
+V akci „2 + 1 zdarma“ si odneseš 3 kusy. Kolik jich zaplatíš?;2
+Cena 99 Kč je skoro;100 Kč;90 Kč;10 Kč
+Proč obchody píšou 99 Kč místo 100 Kč?;vypadá to levněji;je to zákon;neumějí počítat
+Co je sleva?;nižší cena;vyšší cena;dárek zdarma
+Vyplatí se koupit věc jen proto, že je ve slevě?;jen když ji potřebuju;vždycky;nikdy
+Co je kapesné?;peníze od rodičů;druh kapsy;pokuta
+Co je výplata?;peníze za práci;peníze za nákup;pokuta
+Odkud mají rodiče většinou peníze?;z práce;z bankomatu zdarma;ze stromu
+Vyrábí bankomat peníze?;ne, vydá je z účtu;ano;jen v noci
+Co je bankomat?;stroj na výběr peněz;hrací automat;pokladna v kině
+Co je banka?;místo, které hlídá peníze;obchod s jídlem;úřad pro pasy
+Co je bankovní účet?;evidence peněz v bance;účtenka z obchodu;peněženka z kůže
+Co se stane s penězi na účtu, když zaplatíš kartou?;ubudou;přibudou;nic
+Jsou peníze na kartě opravdové?;ano;ne;jen o víkendu
+Co je PIN ke kartě?;tajné číslo;jméno banky;cena karty
+Komu řekneš PIN od své karty?;nikomu cizímu;prodavači;spoluhráči
+Co uděláš, když ztratíš platební kartu?;hned to řeknu rodičům;nic;počkám měsíc
+Co je účtenka?;doklad o nákupu;druh bankovky;reklama
+Proč si schovat účtenku?;kvůli reklamaci;kvůli obrázku;kvůli slevě v kině
+Co je reklamace?;vrácení vadné věci;televizní reklama;nákup navíc
+Co chce reklama?;abys něco koupil;abys šetřil;abys šel spát
+Je v reklamě vždycky celá pravda?;ne;ano;jen v televizi
+Youtuber dostal zaplaceno, aby chválil hračku. Co to je?;reklama;zkouška;dárek
+Co je úspora?;odložené peníze;dluh;daň
+Co je dluh?;peníze, které musím vrátit;peníze v pokladničce;výhra
+Co je půjčka?;peníze, které vrátím;dárek;výplata
+Co je úrok u půjčky?;peníze, co zaplatím navíc;sleva;dárek od banky
+Co je úrok u spoření?;peníze, které přibudou;peníze, co ubudou;pokuta
+Půjčíš si 100 Kč a vrátíš 110 Kč. Kolik Kč jsi zaplatil navíc?;10
+Půjčíš si od kamaráda 20 Kč. Co je správné?;vrátit je;zapomenout;půjčit si víc
+Co je rozpočet?;plán příjmů a výdajů;druh účtenky;velký nákup
+Co je příjem?;peníze, které přijdou;peníze, které utratím;cena věci
+Co je výdaj?;peníze, které utratím;peníze, které dostanu;úspora
+Příjem je 500 Kč a výdaje 350 Kč. Kolik Kč zbude?;150
+Co se stane, když pořád utrácím víc, než mám?;budu mít dluhy;zbohatnu;nic
+Co koupíš z rozpočtu nejdřív?;jídlo;hračky;sladkosti
+Co je potřeba, ne jen přání?;zimní boty;nová hra;třetí míč
+Co je přání, ne potřeba?;nová hra;jídlo;teplá bunda
+Co pomůže našetřit na dražší věc?;odkládat kousek pravidelně;utratit vše hned;půjčit si
+Co jsou daně?;peníze pro stát;dárky;úspory
+Co se platí z daní?;školy a silnice;moje hračky;kapesné
+Kdo platí daně?;třeba lidé, co pracují;jen děti;nikdo
+Kolik stojí tísňová linka 112?;nic;100 Kč;10 Kč
+Co je pojištění?;pomoc, když se něco stane;druh hry;výhra v loterii
+Co je nájem?;platba za bydlení;cena auta;druh daně
+Za co doma platíte kromě jídla?;za elektřinu a vodu;za vzduch;za sluníčko
+Co ušetří doma peníze?;zhasínat světla;nechat téct vodu;topit s otevřeným oknem
+Vyhraje v loterii většina lidí?;ne, většina prohraje;ano;každý aspoň jednou
+Hra je zdarma. Můžeš v ní i tak utratit peníze?;ano, za věci ve hře;ne, nikdy;jen v zimě
+Co jsou peníze ve hře koupené za koruny?;utracené opravdové peníze;peníze zdarma;úspory
+Cizí člověk ti slibuje peníze za heslo. Co uděláš?;řeknu to rodičům;dám mu ho;chci víc peněz
+Prodavač ti vrátil o 50 Kč víc. Co je poctivé?;vrátit mu je;nechat si je;rychle odejít
+Najdeš peněženku s doklady. Co uděláš?;odevzdám ji;nechám si ji;vyhodím ji
+Jak lidé obchodovali, než byly peníze?;vyměňovali věci;platili kartou;nijak
+Čím lidé platili kdysi dávno?;mušlemi;baterkami;kartami
+Co je inflace?;věci zdražují;věci zlevňují;mince se lesknou
+Co je podnikatel?;kdo si vydělává vlastní firmou;kdo pracuje v bance;kdo hodně nakupuje
+Co je zisk?;výdělek bez nákladů;všechny utracené peníze;dluh
+Co si koupíš za peníze?;kolo;kamarádství;včerejší den

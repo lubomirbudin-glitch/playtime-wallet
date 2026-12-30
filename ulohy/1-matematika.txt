@@ -1,0 +1,112 @@
+# název: Matematika
+# id: matematika
+# verze: 1
+# autor: Časová peněženka
+# věk: 8-10
+# licence: CC BY-SA 4.0
+# popis: Počítání do tisíce, jednotky, čas, tvary a slovní úlohy.
+# závěrečný úkol: Vymysli tři slovní úlohy z obchodu nebo ze hry, vyřeš je a vysvětli, jak jsi je počítal/a.
+# příklady: ano
+# otázka;odpověď = dítě píše (víc správných odděl |). otázka;správně;špatně;špatně = dítě vybírá.
+Eva má 24 kuliček a 9 prohraje. Kolik jí zbude?;15
+V sáčku je 6 bonbonů. Kolik jich je v 7 sáčcích?;42
+Tričko stojí 180 Kč. Platíš dvěma stovkami. Kolik Kč ti vrátí?;20
+Film začal v 15:30 a trval 90 minut. Kdy skončil?;17:00;16:30;17:30
+32 dětí se rozdělí do 4 stejných skupin. Kolik jich je v každé?;8
+Kolik minut má hodina a půl?;90
+Kolik centimetrů mají 3 metry?;300
+Kolik gramů má půl kilogramu?;500
+Které číslo je největší?;91;89;19
+Kolik stran má šestiúhelník?;6
+Obvod čtverce se stranou 5 cm je kolik cm?;20
+Polovina z 86 je;43
+Dvojnásobek čísla 37 je;74
+Zaokrouhli 67 na desítky;70;60;65
+Kolik je čtvrtina ze 40?;10
+Pes váží 12 kg, kočka 4 kg. Kolikrát je pes těžší?;3
+Autobus veze 28 lidí. 11 vystoupí a 6 nastoupí. Kolik jich jede dál?;23
+Kolik vrcholů má trojúhelník?;3
+Kniha má 100 stran, přečteno je 64. Kolik stran zbývá?;36
+Kolik rohlíků po 3 Kč koupíš za 27 Kč?;9
+Tom má 35 kartiček a dostane 18. Kolik jich má?;53
+V krabici je 8 řad po 6 bonbonech. Kolik je v ní bonbonů?;48
+Za 5 stejných sešitů zaplatíš 45 Kč. Kolik stojí jeden?;9
+Máš 100 Kč a koupíš zmrzlinu za 38 Kč. Kolik Kč ti zbude?;62
+Kolik dní mají 4 týdny?;28
+Kolik hodin mají 2 dny?;48
+Kolik minut jsou 3 hodiny?;180
+Kolik sekund má jedna minuta?;60
+Kolik měsíců mají 2 roky?;24
+Kolik minut je čtvrt hodiny?;15
+Kolik minut jsou tři čtvrtě hodiny?;45
+Kolik metrů má jeden kilometr?;1000|1 000
+Kolik milimetrů má 1 centimetr?;10
+Kolik centimetrů má půl metru?;50
+Kolik metrů je 400 centimetrů?;4
+Kolik kilogramů je 3000 gramů?;3
+Kolik decilitrů má jeden litr?;10
+Kolik gramů má čtvrt kilogramu?;250
+Obvod čtverce se stranou 7 cm je kolik cm?;28
+Obdélník má strany 6 cm a 4 cm. Jaký je jeho obvod v cm?;20
+Obdélník má strany 5 cm a 3 cm. Kolik centimetrových čtverečků ho pokryje?;15
+Trojúhelník má všechny strany 9 cm. Jaký je jeho obvod v cm?;27
+Obvod čtverce je 36 cm. Kolik cm má jedna strana?;9
+Kolik stěn má krychle?;6
+Kolik vrcholů má krychle?;8
+Kolik hran má krychle?;12
+Kolik stran má pětiúhelník?;5
+Který tvar nemá žádný vrchol?;kruh;čtverec;trojúhelník
+Které těleso se kutálí na všechny strany?;koule;krychle;kvádr
+Zaokrouhli 43 na desítky;40;50;45
+Zaokrouhli 85 na desítky;90;80;85
+Zaokrouhli 238 na stovky;200;300;240
+Zaokrouhli 670 na stovky;700;600;680
+Polovina ze 120 je;60
+Třetina z 27 je;9
+Pětina z 50 je;10
+Dvojnásobek čísla 45 je;90
+Trojnásobek čísla 12 je;36
+Čtyřnásobek čísla 11 je;44
+Které číslo je o 25 větší než 60?;85
+Které číslo je o 17 menší než 50?;33
+Které číslo je hned před číslem 500?;499
+Které číslo je hned za číslem 799?;800
+Které číslo má 3 stovky, 0 desítek a 7 jednotek?;307
+Kolik desítek má číslo 80?;8
+Které číslo je nejmenší?;108;180;801
+Které číslo je liché?;37;48;60
+Které číslo je sudé?;54;33;71
+Které číslo se dá beze zbytku dělit pěti?;35;42;53
+Které číslo se dá beze zbytku dělit třemi?;21;20;25
+Kolik zbude, když 17 rozdělíš po pěti?;2
+Kolik zbude, když 23 rozdělíš po čtyřech?;3
+Kolik zbude, když 30 rozdělíš po sedmi?;2
+25 dětí jede auty po 4 dětech. Kolik aut je potřeba?;7
+Film začal v 17:20 a skončil v 18:50. Kolik minut trval?;90
+Vlak jede v 9:45 a cesta trvá 30 minut. Kdy dojede?;10:15;10:05;9:75
+Je 14:10. Kolik bylo před 20 minutami?;13:50;13:90;14:30
+Kolik je 14:00 na ručičkových hodinách?;2 hodiny;4 hodiny;1 hodina
+Dítě platí 60 Kč, dospělý 100 Kč. Kolik Kč dají 2 děti a 1 dospělý?;220
+Jablko stojí 7 Kč a banán 9 Kč. Kolik Kč stojí 3 jablka a 1 banán?;30
+Šetříš 20 Kč týdně. Za kolik týdnů našetříš 160 Kč?;8
+Hra stojí 350 Kč a máš 280 Kč. Kolik Kč ti chybí?;70
+Kolik padesátikorun je dohromady 200 Kč?;4
+Kolik je 2 · 3 + 4?;10
+Kolik je 4 + 2 · 5?;14
+Kolik je 20 − 3 · 4?;8
+Kolik je (4 + 2) · 5?;30
+Kolik je 7 · 0?;0
+Kolik je 25 + 25 + 25 + 25?;100
+Kolik je 300 + 450?;750
+Kolik je 900 − 350?;550
+Kolik je 6 · 20?;120
+Kolik je 240 : 6?;40
+Kolik je 1000 − 1?;999
+Které číslo patří do okénka: __ + 8 = 21?;13
+Které číslo patří do okénka: __ · 6 = 42?;7
+Které číslo patří do okénka: 50 − __ = 35?;15
+Pizzu rozdělíš na 8 dílků a sníš polovinu. Kolik dílků zbude?;4
+Co je víc?;polovina pizzy;čtvrtina pizzy;osmina pizzy
+Třída má 26 dětí, z toho 14 dívek. Kolik je chlapců?;12
+Na dvoře jsou 3 krávy a 5 slepic. Kolik mají dohromady nohou?;22
+Schodiště má 4 patra po 12 schodech. Kolik je to schodů?;48

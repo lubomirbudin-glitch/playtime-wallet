@@ -1,0 +1,25 @@
+name: Kontrola
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  kontrola:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Pravidla programu
+        shell: powershell
+        run: testy\testy.ps1
+      - name: Aktualizace úloh
+        shell: powershell
+        run: testy\ulohy.ps1
+      - name: Výuky a záznamy
+        shell: powershell
+        run: tools\kontrola.ps1
+      # testy\zkouska.ps1 tu není: chce účet bez práv správce a plochu, pouští se na počítači.
