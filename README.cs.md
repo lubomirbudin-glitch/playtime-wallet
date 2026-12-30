@@ -36,12 +36,13 @@ Rodič může ze záznamu lekcí připravit text ke zveřejnění. Vidí přesn�
 
 ## Co program neumí
 
+- Je to raná verze. Zatím běžela jen na jednom počítači, takže počítej s chybami.
 - Nenahradí domluvu s dítětem. Kdo spustí počítač z jiného disku, peněženku obejde.
 - Okno, které je celé zakryté, se nepočítá, i když z něj hraje zvuk.
 
 ## Chci přispět
 
-- **Výuka** je obyčejný textový soubor, programovat není potřeba. Přijmeme ji, až jí projde aspoň jedno dítě a rodič přiloží záznam beze jména.
+- **Výuka** je obyčejný textový soubor, programovat není potřeba. Přijmeme ji, až jí projde aspoň jedno dítě. **Výuky od ostatních zatím nepřijímáme, záznam dítěte proto neposílej.** Ještě řešíme, jak s nimi bezpečně zacházet.
 - **Překlad** hodně pomůže. Napřed prosím založ issue, protože texty jsou zatím součástí kódu.
 - **Bezpečnostní chybu** nebo způsob, jak peněženku obejít, nepiš veřejně, viz [SECURITY.md](SECURITY.md).
 

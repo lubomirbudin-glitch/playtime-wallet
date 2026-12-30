@@ -4,6 +4,9 @@ Všechno jde přes pull request a do hlavní verze to pustí jen správce projek
 
 ## Výuka
 
+> **Výuky od ostatních zatím nepřijímáme. Záznam dítěte proto neposílej**, ani v pull requestu, ani v issue.
+> Ještě řešíme, jak se záznamy bezpečně zacházet. Postup níže začne platit, až tohle upozornění zmizí.
+
 1. Napiš ji podle [docs/VYUKA.md](docs/VYUKA.md). Do `C:\Program Files\Penezenka\ulohy` ji zkopíruj jako správce
    a dítě odhlas a přihlas.
 2. Nech ji projít aspoň jedno dítě.
