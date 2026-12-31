@@ -4,14 +4,11 @@ Všechno jde přes pull request a do hlavní verze to pustí jen správce projek
 
 ## Výuka
 
-> **Výuky od ostatních zatím nepřijímáme. Záznam dítěte proto neposílej**, ani v pull requestu, ani v issue.
-> Postup níže začne platit, až tohle upozornění zmizí.
-
 1. Napiš ji podle [docs/VYUKA.md](docs/VYUKA.md). Do `C:\Program Files\Penezenka\ulohy` ji zkopíruj jako správce
    a dítě odhlas a přihlas.
 2. Nech ji projít aspoň jedno dítě.
 3. Připrav záznam: **Rodič > Záznam výuky**. Přečti si, co v něm je.
-4. Záznam pošli správci **soukromě**. Adresu sem doplníme, až začneme výuky přijímat.
+4. Záznam pošli správci **soukromě**. E-mail: lubomirbudin@gmail.com.
 5. Pošli pull request jen s výukou, složka se jmenuje podle `id`: `vyuky/zvirata/vyuka.txt`.
 
 Správce ze záznamu vyrobí `souhrn-1.txt`, ve kterém není nic, co dítě napsalo, a přidá ho k výuce. Do té doby
