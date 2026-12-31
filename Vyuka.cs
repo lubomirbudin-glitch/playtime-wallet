@@ -261,7 +261,57 @@ namespace Penezenka
             return ch;
         }
 
-        // Celé repo: výuky v programu (ulohy) a výuky od ostatních (vyuky\id\vyuka.txt a zaznam-*.txt).
+        // Ze soukromého záznamu udělá to jediné, co smí do veřejného repa. Text dítěte v něm není.
+        // Záznam musí nejdřív projít kontrolou Zaznamu.
+        public static string Souhrn(string zaznam, Smer vyuka)
+        {
+            string vek = "", bavilo = "", oddil = "";
+            var dny = new List<string>();
+            var tezke = new List<string>();
+            foreach (string r in zaznam.Replace("\r", "").Split('\n'))
+            {
+                if (r == "[lekce]" || r == "[otázky]" || r == "[závěrečná práce]" || r == "[zhodnocení]") { oddil = r; continue; }
+                if (oddil == "" && r.StartsWith("# věk: ")) vek = r.Substring(7).Trim();
+                if (oddil == "" && r.StartsWith("# bavilo: ")) bavilo = r.Substring(10).Trim();
+                if (r == "" || r[0] == '#') continue;
+                string[] c = r.Split(';');
+                if (oddil == "[lekce]") dny.Add(c[0]);
+                if (oddil == "[otázky]" && int.Parse(c[2]) < int.Parse(c[1])) tezke.Add(r);
+            }
+            return string.Join("\r\n", new[] { "# souhrn: 1", "# id: " + vyuka.Id, "# otisk výuky: " + vyuka.OtiskOtazek(), "# věk: " + vek, "# bavilo: " + bavilo,
+                "# lekcí: " + dny.Count, "# dnů: " + dny.Distinct().Count(), "", "[těžké otázky]", "# otázka;kolikrát;správně" }.Concat(tezke.Take(10)).ToArray()) + "\r\n";
+        }
+
+        // Projde jen přesně daný tvar. Každý řádek navíc by mohl být něco soukromého.
+        public static List<string> SouhrnChyby(string text, Smer vyuka)
+        {
+            var ch = new List<string>();
+            var h = new Dictionary<string, string>();
+            string[] klice = { "souhrn", "id", "otisk výuky", "věk", "bavilo", "lekcí", "dnů" };
+            var zname = new HashSet<string>(vyuka.Banka.Select(x => vyuka.Popisek(x)));
+            bool otazky = false;
+            foreach (string r in text.TrimStart('\uFEFF').Replace("\r", "").Split('\n'))
+            {
+                if (r == "" || (otazky && r == "# otázka;kolikrát;správně")) continue;
+                if (r == "[těžké otázky]") { otazky = true; continue; }
+                int i = r.IndexOf(": ");
+                if (!otazky && r.StartsWith("# ") && i > 0 && klice.Contains(r.Substring(2, i - 2))) { h[r.Substring(2, i - 2)] = r.Substring(i + 2); continue; }
+                string[] c = r.Split(';');
+                int[] n = otazky && c.Length == 3 ? Cisla(new[] { c[1], c[2] }) : null;
+                if (n == null || !zname.Contains(c[0]) || n[0] < 1 || n[1] > n[0]) ch.Add("řádek, který v souhrnu nemá být: „" + r + "“");
+            }
+            Func<string, string> u = delegate(string k) { string x; return h.TryGetValue(k, out x) ? x : ""; };
+            if (u("souhrn") != "1") ch.Add("tohle není souhrn výuky");
+            if (u("id") != vyuka.Id) ch.Add("souhrn patří k jiné výuce");
+            else if (u("otisk výuky") != vyuka.OtiskOtazek()) ch.Add("otázky se od průchodu změnily, souhrn je k jiné verzi");
+            if (!Pruchod.Pasma.Contains(u("věk"))) ch.Add("chybí věkové pásmo");
+            if (!new[] { "ano", "trochu", "ne" }.Contains(u("bavilo"))) ch.Add("bavilo má být ano, trochu nebo ne");
+            int[] p = Cisla(new[] { u("lekcí"), u("dnů") });
+            if (p == null || p[0] < Pruchod.Lekci || p[1] < Pruchod.Dnu || p[1] > p[0]) ch.Add("výuka není projitá");
+            return ch;
+        }
+
+        // Celé repo: výuky v programu (ulohy) a výuky od ostatních (vyuky\id\vyuka.txt a souhrn-*.txt).
         public static List<string> Repo(string koren)
         {
             var ch = new List<string>();
@@ -284,9 +334,16 @@ namespace Penezenka
                 ch.AddRange(Vyuky(r).Select(x => kde + "vyuka.txt: " + x));
                 if (s.Id != id) ch.Add(kde + ": složka se má jmenovat podle id „" + s.Id + "“");
                 if (!idcka.Add(s.Id)) ch.Add(kde + ": id už má jiná výuka");
-                string[] zaznamy = Directory.GetFiles(d, "zaznam-*.txt");
-                if (zaznamy.Length == 0) ch.Add(kde + ": chybí záznam, výuku musí projít aspoň jedno dítě");
-                foreach (string z in zaznamy.OrderBy(x => x)) ch.AddRange(Zaznamu(File.ReadAllText(z, Encoding.UTF8), s).Select(x => kde + Path.GetFileName(z) + ": " + x));
+                int souhrnu = 0;
+                foreach (string z in Directory.GetFileSystemEntries(d).OrderBy(x => x))
+                {
+                    string jmeno = Path.GetFileName(z);
+                    if (jmeno == "vyuka.txt") continue;
+                    if (!Regex.IsMatch(jmeno, "^souhrn-[0-9]+[.]txt$") || Directory.Exists(z)) { ch.Add(kde + jmeno + ": sem patří jen vyuka.txt a souhrn-1.txt, celý záznam dítěte sem nesmí"); continue; }
+                    souhrnu++;
+                    ch.AddRange(SouhrnChyby(File.ReadAllText(z, Encoding.UTF8), s).Select(x => kde + jmeno + ": " + x));
+                }
+                if (souhrnu == 0) ch.Add(kde + ": chybí souhrn, výuku musí projít aspoň jedno dítě");
             }
             return ch;
         }
@@ -345,7 +402,7 @@ namespace Penezenka
             Ui.Popis(this, "Přesně tohle se uloží", 440, 14, 440, 22, 14, false, ContentAlignment.MiddleLeft);
             var nahled = pole(440, 38, 440, 436, true);
             var souhlas = new CheckBox { Left = Ui.S(440), Top = Ui.S(482), Width = Ui.S(440), Height = Ui.S(48), Font = Ui.F(14, false), ForeColor = Ui.Text,
-                Text = "Četl jsem to. Není tam jméno, škola, místo ani kontakt a se zveřejněním souhlasíme dítě i já." };
+                Text = "Četl jsem to. Není tam jméno, škola, místo ani kontakt. S odesláním a se zveřejněním souhrnu souhlasíme dítě i já." };
             Controls.Add(souhlas);
             Button uloz = null;
             Pruchod p = null;

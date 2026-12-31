@@ -3,6 +3,7 @@
 [English](README.md) · **Česky**
 
 Program pro Windows, ve kterém si dítě učením vydělává minuty na hry a videa.
+**[Web, kde si každou výuku můžeš vyzkoušet](https://lubomirbudin-glitch.github.io/playtime-wallet/)**
 
 ![Průvodce, malý robot v modré kapuci, vítá dítě](docs/uvod.png)
 
@@ -42,7 +43,7 @@ Rodič může ze záznamu lekcí připravit text ke zveřejnění. Vidí přesn�
 
 ## Chci přispět
 
-- **Výuka** je obyčejný textový soubor, programovat není potřeba. Přijmeme ji, až jí projde aspoň jedno dítě. **Výuky od ostatních zatím nepřijímáme, záznam dítěte proto neposílej.** Ještě řešíme, jak s nimi bezpečně zacházet.
+- **Výuka** je obyčejný textový soubor, programovat není potřeba. Přijmeme ji, až jí projde aspoň jedno dítě. **Výuky od ostatních zatím nepřijímáme, záznam dítěte proto neposílej.** Přijímat je budeme soukromě a veřejný bude jen krátký souhrn bez toho, co dítě napsalo.
 - **Překlad** hodně pomůže. Napřed prosím založ issue, protože texty jsou zatím součástí kódu.
 - **Bezpečnostní chybu** nebo způsob, jak peněženku obejít, nepiš veřejně, viz [SECURITY.md](SECURITY.md).
 

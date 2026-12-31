@@ -19,7 +19,7 @@ static class KontrolaVyuky
         if (a[0] == "--repo")
         {
             int n = Vypis("celé repo", Kontrola.Repo(a[1]));
-            foreach (string f in Directory.GetFiles(a[1], "*.txt", SearchOption.AllDirectories).Where(x => x.Contains("\\ulohy\\") || x.Contains("\\vyuky\\")))
+            foreach (string f in new[] { "ulohy", "vyuky" }.Select(x => Path.Combine(a[1], x)).Where(Directory.Exists).SelectMany(x => Directory.GetFiles(x, "*.txt", SearchOption.AllDirectories)))
                 foreach (string x in Kontrola.Upozorneni(File.ReadAllLines(f, Encoding.UTF8))) Console.WriteLine("  ? rozhodni sám, " + Path.GetFileName(f) + " " + x);
             return n == 0 ? 0 : 1;
         }
@@ -27,6 +27,12 @@ static class KontrolaVyuky
         int chyb = Vypis("výuka", Kontrola.Vyuky(r));
         foreach (string x in Kontrola.Upozorneni(r)) Console.WriteLine("  ? rozhodni sám, " + x);
         if (a.Length > 1) chyb += Vypis("záznam", Kontrola.Zaznamu(File.ReadAllText(a[1], Encoding.UTF8), Ulohy.ZeSouboru(Path.GetFileNameWithoutExtension(a[0]), r)));
+        if (chyb == 0 && a.Length > 2)
+        {
+            if (File.Exists(a[2])) { Console.WriteLine("Soubor " + a[2] + " už existuje."); return 1; }
+            File.WriteAllText(a[2], Kontrola.Souhrn(File.ReadAllText(a[1], Encoding.UTF8), Ulohy.ZeSouboru(Path.GetFileNameWithoutExtension(a[0]), r)), new UTF8Encoding(false));
+            Console.WriteLine("souhrn: " + a[2]);
+        }
         return chyb == 0 ? 0 : 1;
     }
 }

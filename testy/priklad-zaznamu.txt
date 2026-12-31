@@ -1,0 +1,48 @@
+# Vymyšlený příklad pro zkoušku nástroje, ne záznam skutečného dítěte.
+# záznam: 1
+# výuka: Zvířata
+# id: zvirata
+# verze: 1
+# otisk výuky: D2008C36BD40
+# věk: 8-9
+# bavilo: ano
+# prošlo: ano
+
+[lekce]
+# den;správně;z;minut
+1;9;10;3
+2;9;10;3
+3;9;10;3
+4;9;10;3
+5;9;10;3
+
+[otázky]
+# otázka;kolikrát;správně, nejtěžší nahoře
+Kolik nohou má pavouk?;1;0
+Čím dýchá kapr?;2;1
+Co staví bobr na potoce?;2;1
+Co se vylíhne z motýlího vajíčka?;3;2
+Čím se živí býložravec?;4;3
+Co se vylíhne ze žabího vajíčka?;4;4
+Jak se jmenuje mládě krávy?;3;3
+Jak se jmenuje mládě koně?;3;3
+Které zvíře v zimě spí zimním spánkem?;3;3
+Který pták odlétá na zimu do Afriky?;3;3
+Které zvíře je masožravec?;3;3
+Které zvíře má vnitřní kostru?;3;3
+Který savec umí opravdu létat?;3;3
+Které zvíře je pták?;2;2
+Čím dýchá delfín?;2;2
+Z čeho včely dělají med?;2;2
+K čemu jsou zajíci dlouhé uši?;2;2
+Kolik nohou má včela?;1;1
+Které zvíře je savec?;1;1
+Které zvíře snáší vejce?;1;1
+Čím je pokryté tělo ptáků?;1;1
+Které zvíře je noční lovec?;1;1
+
+[závěrečná práce]
+Vybral jsem si rysa. Žije v lese a loví srnce.
+
+[zhodnocení]
+Těžké bylo, čím dýchá kapr.

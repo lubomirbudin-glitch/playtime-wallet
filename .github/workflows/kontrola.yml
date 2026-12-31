@@ -22,4 +22,7 @@ jobs:
       - name: Výuky a záznamy
         shell: powershell
         run: tools\kontrola.ps1
+      - name: Souhrn ze záznamu
+        shell: powershell
+        run: tools\kontrola.ps1 docs\vzor\zvirata.txt testy\priklad-zaznamu.txt build\souhrn.txt
       # testy\zkouska.ps1 tu není: chce účet bez práv správce a plochu, pouští se na počítači.
