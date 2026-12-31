@@ -56,7 +56,7 @@ Soubor je soukromý a nepatří na GitHub ani do issue. Veřejný je jen souhrn,
 věkové pásmo, jestli výuka bavila, počet lekcí a dnů a nejvýš deset otázek, které dítěti nešly.
 **Závěrečná práce a zhodnocení se nezveřejňují.**
 
-Rodič může kdykoliv požádat o smazání. Správce smaže soukromý záznam i souhrn, v historii gitu ale souhrn zůstane.
+Rodič může kdykoliv požádat o smazání na lubomirbudin@gmail.com. Správce smaže soukromý záznam i souhrn, v historii gitu ale souhrn zůstane.
 
 ## Schválení
 

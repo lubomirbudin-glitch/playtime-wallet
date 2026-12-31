@@ -45,7 +45,7 @@ A parent can turn the lesson history into a text for publishing, sees exactly wh
 
 ## Contribute
 
-- **A lesson** is a plain text file, so you do not need to program. We will accept it once at least one child has completed it. **We are not taking lessons from others yet, so please do not send any child's record.** Records will be accepted privately, and only a short summary without the child's own words will be public.
+- **A lesson** is a plain text file, so you do not need to program. We will accept it once at least one child has completed it. **Never put a child's record on GitHub.** A parent sends it privately by e-mail, and only a short summary without the child's own words is made public.
 - **A translation** would help a lot. Please open an issue first, because the texts are still part of the code.
 - **A security problem** or a way around the wallet: please do not post it publicly, see [SECURITY.md](SECURITY.md).
 

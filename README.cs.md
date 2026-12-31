@@ -43,7 +43,7 @@ Rodič může ze záznamu lekcí připravit text ke zveřejnění. Vidí přesn�
 
 ## Chci přispět
 
-- **Výuka** je obyčejný textový soubor, programovat není potřeba. Přijmeme ji, až jí projde aspoň jedno dítě. **Výuky od ostatních zatím nepřijímáme, záznam dítěte proto neposílej.** Přijímat je budeme soukromě a veřejný bude jen krátký souhrn bez toho, co dítě napsalo.
+- **Výuka** je obyčejný textový soubor, programovat není potřeba. Přijmeme ji, až jí projde aspoň jedno dítě. **Záznam dítěte nikdy nedávej na GitHub.** Rodič ho pošle soukromě e-mailem a veřejný bude jen krátký souhrn bez toho, co dítě napsalo.
 - **Překlad** hodně pomůže. Napřed prosím založ issue, protože texty jsou zatím součástí kódu.
 - **Bezpečnostní chybu** nebo způsob, jak peněženku obejít, nepiš veřejně, viz [SECURITY.md](SECURITY.md).
 

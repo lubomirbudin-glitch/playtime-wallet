@@ -1,7 +1,7 @@
 {
   "repo": "https://github.com/lubomirbudin-glitch/playtime-wallet",
-  "prijem_vyuk": false,
-  "kontakt_zaznamy": null,
+  "prijem_vyuk": true,
+  "kontakt_zaznamy": "lubomirbudin@gmail.com",
   "dary": null,
   "kontakt_skoly": null
 }
