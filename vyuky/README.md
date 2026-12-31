@@ -1,6 +1,7 @@
 # Výuky od ostatních
 
-Každá má vlastní složku podle `id`, v ní `vyuka.txt` a aspoň jeden záznam `zaznam-1.txt` od dítěte, které jí prošlo.
+Každá má vlastní složku podle `id`, v ní `vyuka.txt` a aspoň jeden `souhrn-1.txt` o tom, jak jí dítě prošlo.
+Celý záznam dítěte sem nepatří.
 Zatím tu žádná není. Jak přidat první: [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 Do programu ji dostaneš tak, že `vyuka.txt` zkopíruješ jako správce do `C:\Program Files\Penezenka\ulohy`

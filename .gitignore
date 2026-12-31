@@ -6,5 +6,7 @@ build/
 pin.txt
 stav.txt
 /zaznam.txt
+zaznam-*.txt
 povolene.ini
 tajna-slova.txt
+web/_site/

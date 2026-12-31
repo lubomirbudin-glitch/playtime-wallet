@@ -41,7 +41,7 @@ Soubor je jen text. Nic nespustí a neumí změnit, kolik minut se vydělá.
 Peněženka si u každé dokončené lekce, i nesplněné, zapíše den, délku a u každé otázky, jestli byla správně.
 Co dítě napsalo, neukládá. Záznam zůstává v počítači v souboru `zaznam.txt`.
 
-Ke zveřejnění ho připraví rodič: **Rodič > Záznam výuky**. Doplní závěrečnou práci a zhodnocení, vpravo vidí
+Rodič z něj připraví soubor k odeslání: **Rodič > Záznam výuky**. Doplní závěrečnou práci a zhodnocení, vpravo vidí
 přesně to, co se uloží, a potvrdí souhlas svůj i dítěte. Program nic neposílá, soubor pošle rodič sám.
 
 | V záznamu je | V záznamu není |
@@ -52,7 +52,11 @@ přesně to, co se uloží, a potvrdí souhlas svůj i dítěte. Program nic nep
 | u každé otázky kolikrát přišla a kolikrát byla správně | jiné programy a weby, minuty, jméno počítače |
 | závěrečná práce a zhodnocení | |
 
-Obrázek nebo jiný soubor se přikládá zvlášť. Nesmí na něm být obličej, jméno, škola ani hlas dítěte.
+Soubor je soukromý a nepatří na GitHub ani do issue. Veřejný je jen souhrn, který z něj správce vyrobí:
+věkové pásmo, jestli výuka bavila, počet lekcí a dnů a nejvýš deset otázek, které dítěti nešly.
+**Závěrečná práce a zhodnocení se nezveřejňují.**
+
+Rodič může kdykoliv požádat o smazání. Správce smaže soukromý záznam i souhrn, v historii gitu ale souhrn zůstane.
 
 ## Schválení
 
@@ -60,6 +64,8 @@ Obrázek nebo jiný soubor se přikládá zvlášť. Nesmí na něm být obliče
 2. Člověk přečte všechny otázky: jsou správně, pro daný věk a bez reklamy.
 3. Člověk přečte závěrečnou práci a zhodnocení: nic neprozradí, kdo dítě je.
 4. Otázky, které dítěti nešly, zkontroluje znovu. Často je chyba v otázce.
+5. Ze záznamu vyrobí souhrn a do repa přidá jen ten:
+   `powershell -File tools\kontrola.ps1 vyuky\zvirata\vyuka.txt soukrome\zaznam.txt vyuky\zvirata\souhrn-1.txt`
 
 Kontrola pozná jen nápadné údaje, jména obecně nepozná. Záznam je obyčejný text a dá se vymyslet, takže
 není důkaz. Pomáhá poznat výuku, kterou nikdo nezkusil, a otázky, které jsou špatně položené.

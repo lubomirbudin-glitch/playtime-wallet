@@ -1,0 +1,93 @@
+:root {
+  color-scheme: light dark;
+  --pozadi: #fff; --plocha: #e8f4fd; --karta: #fff; --text: #1c2230; --tlumeny: #51607a; --cara: #c5dbec;
+  --odkaz: #0b5c9e; --tl: #1c2230; --tl-text: #fff; --plus: #0f7445; --minus: #a4430a; --nebe: #a9d9fa;
+}
+@media (prefers-color-scheme: dark) { :root {
+  --pozadi: #151a25; --plocha: #1e2636; --karta: #1e2636; --text: #eef3fa; --tlumeny: #aebbd0; --cara: #3a4760;
+  --odkaz: #86c9fa; --tl: #40c080; --tl-text: #10151e; --plus: #58d69a; --minus: #ffb040; --nebe: #22405c;
+} }
+* { box-sizing: border-box; }
+html { scroll-padding-top: 1rem; }
+body { margin: 0; background: var(--pozadi); color: var(--text); font: 1.0625rem/1.6 "Segoe UI", system-ui, sans-serif; overflow-wrap: break-word; }
+.sire { width: min(68rem, 100% - 2.5rem); margin-inline: auto; }
+.text > :not(h1, h2) { max-width: 42rem; }
+h1, h2, h3, h4 { line-height: 1.15; text-wrap: balance; }
+h1 { font-size: clamp(2.2rem, 1.4rem + 3.6vw, 3.9rem); font-weight: 800; letter-spacing: -.025em; margin: 0 0 1rem; }
+h2 { font-size: 1.6rem; font-weight: 750; letter-spacing: -.01em; margin: 0 0 .8rem; }
+h3 { font-size: 1.15rem; margin: 0 0 .35rem; }
+h4 { font-size: 1rem; margin: 1.2rem 0 .3rem; }
+p { margin: 0 0 1rem; max-width: 42rem; }
+a { color: var(--odkaz); text-underline-offset: .18em; }
+:focus-visible { outline: 3px solid var(--odkaz); outline-offset: 3px; border-radius: 4px; }
+.perex { font-size: 1.25rem; line-height: 1.5; }
+.drobne { color: var(--tlumeny); font-size: .95rem; }
+.preskoc { position: absolute; left: -99rem; }
+.preskoc:focus { left: 1rem; top: 1rem; background: var(--pozadi); padding: .5rem 1rem; z-index: 1; }
+
+.hlava { background: var(--nebe); }
+.hlava .sire { display: flex; flex-wrap: wrap; gap: .4rem 2rem; align-items: center; justify-content: space-between; padding-block: 1rem; }
+.hlava a { color: var(--text); text-decoration: none; }
+.hlava a:hover, .hlava [aria-current] { text-decoration: underline; text-decoration-thickness: 2px; }
+.znacka { font-weight: 800; font-size: 1.15rem; }
+nav { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; }
+main { padding-bottom: 4rem; }
+main > .sire { margin-top: 3.5rem; }
+main > div.sire > h2, main > div.sire > section { margin-top: 3rem; }
+main > .text > h2 { margin-top: 2.5rem; }
+footer { background: var(--plocha); padding-block: 1.8rem; color: var(--tlumeny); }
+footer p { margin: 0; }
+
+.dva { display: grid; gap: 2.5rem 4rem; }
+.dva > * { min-width: 0; }
+@media (min-width: 50rem) { .dva { grid-template-columns: 1fr 1fr; align-items: start; } }
+.uvod { background: var(--nebe); }
+.uvod .dva { align-items: center; padding-block: 1.5rem 0; }
+.uvod img { width: min(100%, 23rem); height: auto; display: block; margin-inline: auto; }
+.uvod .pozor { background: var(--pozadi); }
+@media (max-width: 49.99rem) { .uvod img { width: 13rem; } }
+.akce { display: flex; flex-wrap: wrap; gap: .8rem 1.5rem; align-items: center; }
+.uvod .akce a:not(.tl) { color: var(--text); }
+.tl { display: inline-block; border: 0; border-radius: .6rem; background: var(--tl); color: var(--tl-text); font: inherit; font-weight: 700; padding: .7rem 1.3rem; text-decoration: none; cursor: pointer; }
+.tl:hover { filter: brightness(1.25); }
+
+.ucet { margin: 0; background: var(--plocha); border-radius: 1rem; padding: 1.6rem; }
+.ucet figcaption { font-weight: 750; font-size: 1.25rem; margin-bottom: .6rem; }
+.ucet dl { margin: 0 0 1rem; }
+.ucet dl div { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .7rem 0; border-bottom: 1px solid var(--cara); }
+.ucet dd { margin: 0; font-weight: 750; font-size: 1.3rem; color: var(--minus); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ucet .plus dd { color: var(--plus); }
+.ucet p { margin: 0; color: var(--tlumeny); font-size: .95rem; }
+
+.karty, .projekty { list-style: none; margin: 0 0 1.5rem; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr)); }
+.karta { display: flex; flex-direction: column; height: 100%; padding: 1.2rem; border: 1px solid var(--cara); border-radius: .8rem; background: var(--karta); color: var(--text); text-decoration: none; }
+.karta:hover { border-color: var(--odkaz); }
+.karta:hover h3 { text-decoration: underline; }
+.karta p { margin: 0 0 .8rem; }
+.karta .drobne { margin: auto 0 0; }
+.projekty { grid-template-columns: 1fr; gap: 0; }
+.projekty li { padding: 1.3rem 0; border-bottom: 1px solid var(--cara); }
+.projekty p { margin: 0 0 .3rem; }
+.ukol { font-size: 1.2rem; font-weight: 600; line-height: 1.45; }
+.udaje { margin: 1.5rem 0; }
+.udaje div { display: flex; gap: 1rem; padding: .3rem 0; }
+.udaje dt { width: 5rem; flex: none; color: var(--tlumeny); }
+.udaje dd { margin: 0; }
+
+.zkus { background: var(--plocha); border-radius: 1rem; padding: 1.6rem; min-height: 24rem; }
+.otazka { font-size: 1.4rem; font-weight: 700; line-height: 1.3; min-height: 3.6rem; }
+.otazka:focus { outline: none; }
+.odpovedi { display: flex; flex-direction: column; align-items: start; gap: .6rem; margin-bottom: 1rem; }
+.volba { width: 100%; text-align: left; font: inherit; padding: .7rem 1rem; border: 2px solid var(--cara); border-radius: .6rem; background: var(--pozadi); color: var(--text); cursor: pointer; }
+.volba:hover:enabled, .volba.vybrano { border-color: var(--odkaz); }
+.odpovedi input { width: 100%; font: inherit; font-size: 1.2rem; padding: .6rem .9rem; border: 2px solid var(--tlumeny); border-radius: .6rem; background: var(--pozadi); color: var(--text); }
+.odpovedi .tl:disabled { display: none; }
+.vysledek { font-weight: 700; min-height: 1.6em; }
+.ano { color: var(--plus); } .ne { color: var(--minus); }
+
+.pruchod { border-top: 1px solid var(--cara); padding: 1.5rem 0; }
+pre { background: var(--plocha); border-radius: .6rem; padding: 1rem 1.2rem; overflow-x: auto; }
+code { font-family: Consolas, ui-monospace, monospace; font-size: .95em; }
+.pozor { border: 2px solid var(--minus); border-radius: .6rem; padding: .8rem 1.1rem; }
+li + li { margin-top: .4rem; }
+.karty li, .projekty li { margin-top: 0; }

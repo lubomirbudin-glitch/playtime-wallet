@@ -1,9 +1,8 @@
 Co se mění a proč:
 
 **Výuka** (jinak smaž)
-- [ ] Prošlo jí aspoň jedno dítě a záznam je přiložený.
-- [ ] Jsem rodič nebo zákonný zástupce, dítě i já se zveřejněním souhlasíme.
-- [ ] Nikde není jméno, škola, místo, kontakt, obličej ani hlas dítěte.
+- [ ] Prošlo jí aspoň jedno dítě a rodič poslal záznam soukromě správci.
+- [ ] Záznam ani žádný jiný údaj o dítěti tu není.
 - [ ] Otázky jsou moje a zveřejňuju je pod CC BY-SA 4.0.
 
 **Program** (jinak smaž)

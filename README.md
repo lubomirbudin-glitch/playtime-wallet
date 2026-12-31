@@ -3,6 +3,7 @@
 **English** · [Česky](README.cs.md)
 
 A Windows program where children earn minutes for games and videos by learning.
+**[Website with all lessons to try (in Czech)](https://lubomirbudin-glitch.github.io/playtime-wallet/)**
 
 ![The guide, a small robot in a blue hoodie, greets the child in Czech](docs/uvod.png)
 
@@ -44,7 +45,7 @@ A parent can turn the lesson history into a text for publishing, sees exactly wh
 
 ## Contribute
 
-- **A lesson** is a plain text file, so you do not need to program. We will accept it once at least one child has completed it. **We are not taking lessons from others yet, so please do not send any child's record.** We are still working out how to handle those records safely.
+- **A lesson** is a plain text file, so you do not need to program. We will accept it once at least one child has completed it. **We are not taking lessons from others yet, so please do not send any child's record.** Records will be accepted privately, and only a short summary without the child's own words will be public.
 - **A translation** would help a lot. Please open an issue first, because the texts are still part of the code.
 - **A security problem** or a way around the wallet: please do not post it publicly, see [SECURITY.md](SECURITY.md).
 
